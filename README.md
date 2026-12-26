@@ -2,8 +2,7 @@
 
 Portal pessoal e acadêmico de **Tiago Alves de Oliveira**, reunindo pesquisa, ensino, extensão, software, recursos técnicos e o acervo histórico da trajetória docente.
 
-> **Status atual:** migração ativa para Astro.  
-> O portal já é publicado por GitHub Actions/GitHub Pages, com Vercel usado para previews de branches e Pull Requests.
+> **Status atual (2026-12-26):** portal Astro publicado em [tiagofga.com.br](https://tiagofga.com.br), via GitHub Pages. Vercel permanece como preview. A próxima fase combina estabilização, inventário acadêmico, reconstrução das disciplinas de programação e uma prova de conceito isolada de Cloudflare Workers Static Assets.
 
 ## Objetivo
 
@@ -60,7 +59,8 @@ tiagofga.com.br / tiagofga.github.io
 - **GitHub Pages** para publicação;
 - **Vercel Preview** para revisão visual de branches/PRs;
 - **Cloudflare** para DNS e camada de borda;
-- **Cloudflare R2** planejado para o acervo binário histórico.
+- **Cloudflare R2** planejado para o acervo binário histórico;
+- **Cloudflare Workers Static Assets** em avaliação experimental, sem mudança de produção aprovada.
 
 ## Páginas institucionais
 
@@ -96,18 +96,27 @@ O catálogo de software não replica automaticamente todos os repositórios do G
 
 A área de ensino está sendo organizada em duas camadas claramente separadas.
 
-### Disciplinas atuais
+### Disciplinas e transição semestral
 
-No semestre **2026/2**, o protótipo considera:
+O código publicado ainda apresenta o semestre **2026/2**:
 
-- **Inteligência Artificial** — com acesso ao projeto EC-IA;
+- **Inteligência Artificial** — projeto [EC-IA](https://ia.tiagofga.com.br/); os links antigos no código devem ser atualizados;
 - **Laboratório de Introdução à Programação de Computadores (LIPC)** — integração ao portal em definição.
 
-As disciplinas atuais aparecem primeiro na homepage e na rota:
+A próxima atualização deve arquivar as ofertas de 2026/2 e preparar 2027/1, sem apagar recursos de acesso permanente. Prioridade de preparação: PC e LPC. As ofertas ativas devem ser exibidas primeiro na homepage e na rota:
 
 ```text
 /ensino/
 ```
+
+### Reconstrução das disciplinas de programação
+
+Prioridade de desenvolvimento: Programação de Computadores (PC) e seu laboratório (LPC), seguidos de Introdução à Programação de Computadores (IPC) e LIPC. A oferta efetiva, ementas, cargas horárias e linguagem de programação devem ser confirmadas a partir dos planos oficiais.
+
+- Um projeto/repositório por família de disciplina, integrando teoria e laboratório sem misturar seus planos e atividades; nomes de trabalho: `EC-PC` e `EC-IPC`.
+- Reaproveitar o padrão editorial e técnico de EC-IA: documentação, Beamer, exemplos executáveis, estudos guiados, exercícios, notas visuais e avaliações formativas.
+- Planejar os laboratórios com BOCA, Docker, casos de teste e feedback reproduzível; manter gabaritos, avaliações restritas e registros de estudantes fora dos repositórios públicos.
+- O portal principal cataloga e vincula projetos independentes, sem replicar suas páginas.
 
 ### Acervo histórico
 
@@ -182,7 +191,7 @@ A Etapa 4 implementa a primeira versão funcional do portal bilíngue e da camad
 - JSON-LD descreve a página, o site e o perfil acadêmico;
 - `favicon.svg` e `social-card.svg` passam a fazer parte dos assets globais.
 
-O domínio canônico ainda segue o valor de `site` configurado no Astro (`https://tiagofga.github.io`). A troca para `tiagofga.com.br` será feita somente no cutover definitivo do domínio, evitando canonical apontando prematuramente para o site legado.
+O domínio canônico acompanha o valor de `site` no Astro: `https://tiagofga.com.br`. O corte de domínio já ocorreu; a preservação das URLs e dos downloads antigos permanece pendente.
 
 ## Fechamento visual
 
@@ -197,16 +206,16 @@ Nesta etapa:
 - o rodapé deixa de exibir placeholders genéricos de Lattes e ORCID até validação dos links oficiais;
 - tema claro e escuro continuam utilizando os mesmos componentes e tokens.
 
-A versão em inglês permanece no repositório, mas não é prioridade editorial nesta fase.
+A versão em inglês deve evoluir em paridade com o português para perfil, pesquisa, publicações e colaboração internacional; materiais históricos podem permanecer em português.
 
 ## SEO, AdSense e cutover
 
-A camada de publicação permanece em `https://tiagofga.github.io` nesta fase. O domínio `tiagofga.com.br` continua reservado para um cutover futuro.
+O portal de produção utiliza `https://tiagofga.com.br`, hospedado no GitHub Pages.
 
 Implementado nesta etapa:
 
-- `site` do Astro mantido em `https://tiagofga.github.io`;
-- canonical, Open Graph, Twitter Card e JSON-LD continuam usando GitHub Pages enquanto o domínio personalizado não for ativado;
+- `site` do Astro configurado como `https://tiagofga.com.br`;
+- canonical, Open Graph, Twitter Card e JSON-LD usam o domínio personalizado;
 - `robots.txt` e `sitemap.xml`;
 - política de privacidade em Português e Inglês;
 - suporte opcional a Google Search Console por variável de ambiente;
@@ -228,26 +237,19 @@ Os identificadores acima são apenas exemplos de formato e nunca devem ser publi
 
 Antes de habilitar anúncios para tráfego sujeito às regras europeias, deve ser configurada uma CMP certificada pelo Google conforme a região e o tipo de publicidade.
 
-### Cutover de domínio
+### Domínio e infraestrutura experimental
 
-O cutover para `tiagofga.com.br` foi adiado. O portal continua oficialmente em GitHub Pages até que duas condições sejam atendidas:
+O cutover para `tiagofga.com.br` já ocorreu. Os links Phoca/Joomla de 2015 ainda precisam ser recuperados ou substituídos: a auditoria de código identificou 26 URLs de download direto em três disciplinas, além de links históricos e genéricos. Não houve verificação HTTP individual de todos os links.
 
-1. o domínio personalizado estar configurado em **GitHub Settings → Pages**;
-2. os downloads e URLs legados ainda necessários terem destino preservado.
+A prova de conceito será executada em `feat/cloudflare-workers-deployment`, com um endereço experimental `workers.dev` e o build estático `dist/`. GitHub Pages e Vercel devem continuar ativos durante os testes. Validar roteamento, PT/EN, tema, SEO, 404, redirects, previews, variáveis públicas, desempenho e rollback antes de qualquer alteração no DNS.
 
-O acervo de 2015 ainda contém links para o Joomla em `tiagofga.com.br/index.php/...`. Portanto, mover o DNS antes de migrar ou redirecionar esses recursos quebraria downloads históricos.
+Nenhum adaptador SSR ou alteração de framework é necessária para esse experimento. R2 continua independente da escolha da hospedagem. Avaliar efeitos sobre URLs `tiagofga.github.io/<projeto>/` antes de mover o domínio principal.
 
-Quando o cutover for retomado, a configuração DNS planejada será:
+Referências oficiais:
 
-```text
-A     @     185.199.108.153
-A     @     185.199.109.153
-A     @     185.199.110.153
-A     @     185.199.111.153
-CNAME www   tiagofga.github.io
-```
-
-Os registros AAAA oficiais do GitHub Pages podem ser adicionados em conjunto. Após o provisionamento do certificado, HTTPS deve ser forçado no GitHub Pages.
+- [Workers Static Assets — migração de GitHub Pages](https://developers.cloudflare.com/workers/static-assets/migration-guides/github-pages-to-workers/)
+- [Workers Static Assets — migração de Vercel](https://developers.cloudflare.com/workers/static-assets/migration-guides/vercel-to-workers/static-site/)
+- [Cloudflare R2](https://developers.cloudflare.com/r2/)
 
 ## Desenvolvimento local
 
@@ -297,7 +299,7 @@ merge em main
   ↓
 Deploy Astro to GitHub Pages
   ↓
-tiagofga.github.io
+tiagofga.com.br
 ```
 
 O `main` é protegido por ruleset com Pull Request obrigatório, resolução de conversas, status check `build`, bloqueio de force push e exclusão.
@@ -333,6 +335,12 @@ Política:
 - revisar tecnicamente artigos e tutoriais antes de republicar;
 - não antecipar URLs de armazenamento ainda inexistentes.
 
+## Inventário acadêmico e tecnológico
+
+Antes de uma migração ampla, catalogar backups locais de Joomla/SQL/Phoca e Moodle (se disponíveis), repositórios GitHub, materiais locais, Drive e produção científica. Registrar instituição, disciplina, período, tipo, caminho original, tamanho, SHA-256, duplicidade, disponibilidade, licença/permissão, classificação editorial e destino.
+
+A coleta deve ser inicialmente somente leitura; preservar os originais e manter inventários com caminhos privados, dados de estudantes ou informações restritas localmente. Publicar apenas metadados e arquivos autorizados após curadoria. Não migrar automaticamente avaliações, notas, credenciais ou dados pessoais.
+
 ## Arquivos históricos
 
 O armazenamento definitivo dos binários será separado do repositório do portal.
@@ -345,7 +353,7 @@ Cloudflare R2
 arquivos.tiagofga.com.br
 ```
 
-Até essa infraestrutura existir, os materiais permanecem temporariamente vinculados ao legado.
+Até essa infraestrutura existir, os metadados permanecem vinculados ao legado; isso não garante que os downloads ainda funcionem. A publicação de cada arquivo depende de recuperação, curadoria e verificação de integridade.
 
 ## CMS visual
 
