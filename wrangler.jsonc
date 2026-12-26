@@ -1,0 +1,11 @@
+{
+  // Experimental Worker: do not attach a custom domain during the PoC.
+  "name": "tiagofga-website-poc",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
