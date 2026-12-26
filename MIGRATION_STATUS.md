@@ -2,141 +2,72 @@
 
 Estado operacional da renovação de `tiagofga.github.io` / `tiagofga.com.br`.
 
-Última atualização: **2026-09-21**.
+Última atualização: **2026-12-26**.
 
 ## Estado geral
 
 | Área | Estado |
 | --- | --- |
-| Astro | Operacional |
-| CI | Operacional |
-| Vercel Preview | Operacional |
-| GitHub Pages / Astro | Operacional |
-| Pipeline Jekyll legado | Ainda precisa ser desativado nas configurações do Pages |
-| Homepage | Operacional, ainda em evolução |
-| Área de Ensino | Integrada ao main |
-| UEMG 2015 | Estrutura migrada |
-| Publicações | Landing page criada; metadados ainda pendentes |
-| Tema claro/escuro | Integrado ao main |
-| Sobre | Implementado nesta branch |
-| Pesquisa | Implementado nesta branch |
-| Contato | Integrado ao main |
-| Extensão | Implementado nesta branch |
-| Software | Implementado nesta branch |
-| Recursos | Integrado ao main |
-| Menu mobile | Implementado nesta branch |
-| Acessibilidade base | Em consolidação nesta branch |
-| Componentização | Header, Footer e SectionHeading integrados ao main |
-| PT/EN | Implementado; revisão visual e textual do inglês nesta branch |
-| SEO base | Canonical, hreflang, Open Graph, JSON-LD, sitemap e robots ativos para GitHub Pages |
-| Branding web | Integrado ao main |
-| AdSense | Estrutura preparada; script desativado até publisher ID e CMP estarem configurados |
-| Privacidade | Política PT/EN criada nesta branch |
-| Fechamento visual | Integrado ao main; paridade visual do inglês em revisão nesta branch |
-| Arquivos históricos | Ainda no legado |
-| Cloudflare R2 | Planejado, ainda não criado |
-| Domínio principal | Cutover adiado; GitHub Pages permanece canônico |
-| Joomla | Mantido apenas durante transição |
+| Astro | Build estático; última execução de deploy consultada bem-sucedida |
+| CI / Commitlint | Operacional conforme histórico consultado; reforço de checks planejado |
+| Vercel Preview | Mantido como preview |
+| GitHub Pages | Hospedagem atual de produção |
+| Pipeline Jekyll legado | Confirmar nas configurações se foi desativado |
+| Domínio principal | `https://tiagofga.com.br`; canonical configurado no Astro |
+| Homepage, Sobre, Pesquisa, Contato | Implementados; revisão de conteúdo e visual pendente |
+| Publicações, Extensão, Recursos | Estrutura criada; registros individuais pendentes |
+| Software | Catálogo inicial |
+| Ensino 2026/2 | Conteúdo do semestre ainda exibido; transição para 2027/1 planejada |
+| UEMG 2015 | Sete disciplinas estruturadas; arquivos e links não validados integralmente |
+| Tema, menu e PT/EN | Implementados; testes de paridade, acessibilidade e manutenção pendentes |
+| SEO | Canonical, hreflang, OG, JSON-LD, sitemap e robots implementados |
+| AdSense e privacidade | Estrutura preparada; publicidade desativada |
+| Cloudflare R2 | Planejado; confirmar criação e acesso do bucket antes de depender dele |
+| Cloudflare Workers Static Assets | Prova de conceito planejada, sem mudança de produção |
+| Inventário acadêmico | Pendente de acesso às fontes e execução do catálogo |
+| PC/LPC e IPC/LIPC | Reconstrução planejada; PC/LPC primeiro |
 
-## Branch de trabalho atual
+## Estado do domínio e acervo
+
+O site principal já está em `tiagofga.com.br`. O ajuste canônico está registrado no commit [bcab23a](https://github.com/tiagofga/tiagofga.github.io/commit/bcab23ab474140adf99c18c04f5ef235a4fafb58), de 2026-11-23. GitHub Pages permanece em produção. Não há cutover para Workers aprovado.
+
+A auditoria de dezembro identificou 26 URLs diretas de download legado (13 em IA, 11 em Estrutura de Dados II e 2 em Sistemas Digitais), além de links genéricos e históricos. O catálogo de sete disciplinas não equivale à migração dos arquivos físicos. Os estados HTTP de todos os links não foram verificados individualmente.
+
+Materiais devem ser recuperados de fontes autorizadas, conferidos por SHA-256, classificados por permissão e destinados ao R2 após validação. Não publicar material restrito, dados de alunos, notas ou avaliações automaticamente.
+
+## Publicação atual e experimento
 
 ```text
-feat/seo-adsense-cutover
+branch → PR → Astro CI + Commitlint + Vercel Preview
+                    ↓ revisão
+                  main → GitHub Pages → tiagofga.com.br
 ```
 
-Objetivo da branch:
+Próxima branch experimental: `feat/cloudflare-workers-deployment`.
 
-- consolidar SEO técnico mantendo `tiagofga.github.io` como host canônico;
-- preparar Search Console, AdSense, ads.txt e política de privacidade;
-- manter o cutover de `tiagofga.com.br` adiado;
-- preservar URLs e downloads do Joomla até a migração do legado.
+A prova de conceito usará `dist/` em endereço separado `workers.dev`, com validação de previews, navegação, SEO, redirects, 404 reais e desempenho. Nenhum DNS ou deploy de produção deve ser alterado até decisão explícita. Verificar dependências dos projetos em `github.io` e preparar rollback.
 
-## Ensino atual — protótipo
+## Ensino: transição para 2027/1
 
-Semestre considerado: **2026/2**.
+- EC-IA está disponível em [ia.tiagofga.com.br](https://ia.tiagofga.com.br/); referências antigas no código precisam ser atualizadas.
+- Arquivar a oferta de 2026/2 quando a nova oferta for confirmada, preservando os materiais.
+- Priorizar PC e LPC; depois IPC e LIPC. Confirmar ementas, cargas horárias e ofertas oficiais.
+- Proposta: dois projetos independentes, um por família, com teoria e laboratório integrados e seções próprias.
+- Planejar materiais, exemplos, avaliações formativas, BOCA e Docker; soluções e dados acadêmicos restritos ficam privados.
 
-### Inteligência Artificial
+## Inventário e próximas ações
 
-- estado: atual;
-- acesso principal: EC-IA;
-- deve aparecer na homepage e em `/ensino/`.
+1. Registrar fontes disponíveis: backups Joomla/SQL/Phoca, Moodle se disponível, arquivos locais, GitHub, Drive e produção científica.
+2. Gerar relatório local de metadados, hashes, duplicidade, disponibilidade e permissão; não alterar os originais.
+3. Estabilizar links EC-IA, CI, `.env`, documentação e estados dos downloads legados.
+4. Executar a prova de conceito Cloudflare isoladamente.
+5. Preparar PC/LPC em paralelo e definir os projetos IPC/LIPC.
+6. Consolidar dados e componentes do portal, identidade visual e conteúdo acadêmico bilíngue.
+7. Validar R2 e migrar o acervo curado; concluir mapa de redirects.
+8. Decidir sobre eventual mudança de hospedagem somente com resultados do teste.
 
-### LIPC
+Detalhes, checklists e critérios de saída: [ROADMAP.md](./ROADMAP.md).
 
-- estado: atual;
-- deve aparecer na homepage e em `/ensino/`;
-- destino definitivo da página ainda será decidido.
+## Limitações da atualização
 
-## Acervo UEMG 2015
-
-Estrutura criada para sete disciplinas:
-
-1. Estrutura de Dados II;
-2. Lógica Digital;
-3. Sistemas Digitais;
-4. Introdução à Engenharia da Computação;
-5. Princípios de Desenvolvimento de Algoritmos;
-6. Inteligência Artificial;
-7. Linguagens e Programação de Compiladores.
-
-Os conteúdos permanecem identificados como históricos e não devem ser associados automaticamente às disciplinas atuais.
-
-## Arquivos
-
-Regra temporária:
-
-```text
-páginas Astro
-   ↓
-links do legado
-```
-
-Regra futura:
-
-```text
-páginas Astro
-   ↓
-Cloudflare R2
-   ↓
-arquivos.tiagofga.com.br
-```
-
-A infraestrutura de `arquivos.tiagofga.com.br` **não existe ainda** e nenhuma página deve depender dela antes da criação e validação do armazenamento.
-
-## Publicação
-
-Fluxo atual:
-
-```text
-branch
-  ↓
-PR
-  ↓
-Astro CI + Commitlint + Vercel Preview
-  ↓
-merge
-  ↓
-main
-  ↓
-Deploy Astro to GitHub Pages
-```
-
-Pendência administrativa:
-
-- configurar GitHub Pages exclusivamente com **GitHub Actions** como source;
-- eliminar disparos do pipeline Jekyll legado.
-
-## Próximas decisões
-
-- revisar visualmente as páginas Sobre, Pesquisa e Contato;
-- validar links profissionais e identificadores acadêmicos antes de publicá-los;
-- importar e validar metadados de publicações;
-- revisar o tema em todas as páginas;
-- revisar a tradução inglesa conforme novos conteúdos forem sendo adicionados;
-- criar páginas de Sobre, Pesquisa e Contato;
-- definir destino da disciplina LIPC;
-- continuar componentização de cards, breadcrumbs, callouts e listas de materiais;
-- remover gradualmente frontend legado da raiz;
-- continuar migração de anos/instituições;
-- criar R2 apenas quando chegar a fase de migração dos binários;
-- preparar redirects e cutover de `tiagofga.com.br`.
+Esta revisão documental não executou um novo build local, não verificou configurações privadas de hospedagem nem confirmou o conteúdo real dos backups. Não estabelece que R2, Workers, os novos projetos didáticos ou as correções planejadas já estejam implementados.
