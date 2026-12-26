@@ -1,6 +1,10 @@
 # Cloudflare Workers Static Assets — prova de conceito
 
-**Status:** configuração experimental preparada; build e publicação ainda a validar.
+**Status:** Worker experimental criado e conectado ao GitHub em 2026-12-26; primeiro build do Astro a validar.
+
+URL experimental: https://tiagofga-website-poc.tiagofga.workers.dev/
+
+O Worker foi criado isoladamente antes de vincular o repositório, para selecionar a branch experimental em Settings → Builds. O token automático do Workers Builds foi autorizado; revisar sua necessidade e escopo ao concluir a prova de conceito.
 
 ## Escopo e proteção
 
