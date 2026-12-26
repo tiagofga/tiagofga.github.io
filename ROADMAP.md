@@ -4,6 +4,23 @@ Este roadmap organiza a migração do site pessoal legado para um portal acadêm
 
 O objetivo não é restaurar o Joomla, mas **preservar seu conteúdo e sua história em uma arquitetura moderna**.
 
+## Prioridades de execução — 2026-12-26
+
+As fases abaixo preservam o planejamento original. A execução passa a seguir frentes independentes e PRs pequenos:
+
+| Prioridade | Frente | Entrega |
+| --- | --- | --- |
+| P0 | Inventário acadêmico | Catálogo local e relatório das fontes disponíveis |
+| P0 | Estabilização pós-cutover (v0.2.1, proposta) | Links EC-IA, documentação, CI, ambiente e tratamento de downloads indisponíveis |
+| P0 | Prova de conceito Cloudflare | Deploy experimental sem alteração de DNS |
+| P1 | PC/LPC | Preparação para 2027/1, conteúdo e infraestrutura de laboratório |
+| P1 | Arquitetura e identidade (v0.3.0 / v0.4.0, propostas) | Dados centralizados, componentes, tema, perfil e produção científica |
+| P2 | IPC/LIPC | Reconstrução integrada de teoria e laboratório |
+| P2 | Acervo (v0.5.0, proposta) | Migração validada para R2 e preservação de URLs |
+| P3 | Expansão editorial (v0.6.0 / v1.0.0, propostas) | CMS, recursos, extensão, validação e consolidação |
+
+As versões são marcos propostos, não releases ou compromissos de prazo. A prova de conceito da infraestrutura não deve bloquear a preparação das disciplinas.
+
 ## Visão de destino
 
 ```text
@@ -34,7 +51,7 @@ Arquivos históricos e binários
 arquivos.tiagofga.com.br
 ```
 
-Projetos educacionais e de software continuam independentes e são integrados pelo portal por metadados e links. O provedor definitivo de produção permanece uma decisão separada do preview e do armazenamento de arquivos.
+Projetos educacionais e de software continuam independentes e são integrados pelo portal por metadados e links. A figura mostra o fluxo atual (GitHub Pages e Vercel). Workers Static Assets é candidato para unificar publicação e previews; R2 permanece separado. A adoção definitiva depende da prova de conceito.
 
 ---
 
@@ -73,6 +90,10 @@ Projetos educacionais e de software continuam independentes e são integrados pe
 - [x] integrar Sobre, Pesquisa e Contato à navegação e homepage;
 - [x] consolidar base de tokens de espaçamento, raios e estados visuais;
 - [ ] revisar e simplificar CSS legado/duplicado após fechamento visual;
+- [ ] centralizar dados de perfil, navegação, projetos, disciplinas e links sociais;
+- [ ] definir Content Collections e metadados validados;
+- [ ] carregar fontes locais e consolidar tokens semânticos de tema;
+- [ ] integrar retrato profissional e identificadores acadêmicos validados;
 - [ ] criar componentes reutilizáveis:
   - [x] Header;
   - [x] Footer;
@@ -281,9 +302,10 @@ Para cada material:
 - [x] Twitter/X cards;
 - [x] structured data base para WebPage/ProfilePage, WebSite e Person;
 - [ ] revisar structured data específico conforme novos tipos de conteúdo forem adicionados;
-- [ ] preparar custom domain/CNAME para `tiagofga.com.br` quando o cutover for retomado;
-- [ ] configurar domínio personalizado em GitHub Pages e executar cutover DNS após preservar URLs legadas;
-- [x] manter `tiagofga.github.io` como origem técnica e canônica nesta fase;
+- [x] configurar domínio canônico `https://tiagofga.com.br` no Astro;
+- [x] realizar cutover do domínio principal para GitHub Pages;
+- [ ] corrigir links legados do Joomla e links antigos de EC-IA (usar `https://ia.tiagofga.com.br/`);
+- [ ] avaliar sitemap automático, social card raster e metadados acadêmicos;
 - [ ] validar DNS, TLS e DNSSEC via Cloudflare.
 
 **Critério de saída:** mudança de plataforma não quebra navegação histórica nem indexação relevante.
@@ -312,7 +334,7 @@ Para cada material:
 - [ ] desativar completamente o pipeline Jekyll legado nas configurações do Pages;
 - [x] validar preview automático conectado ao repositório;
 - [x] adotar GitHub Pages como publicação técnica atual;
-- [ ] decidir se GitHub Pages permanecerá como produção definitiva após o cutover do domínio;
+- [ ] executar prova de conceito de Workers Static Assets antes de decidir se GitHub Pages permanecerá como produção definitiva;
 - [ ] manter preview e produção desacoplados da camada de arquivos.
 
 ---
@@ -327,7 +349,7 @@ Para cada material:
 - [ ] validar mobile;
 - [ ] validar acessibilidade;
 - [ ] validar redirects;
-- [ ] apontar DNS para GitHub Pages após preservar downloads e rotas legadas;
+- [x] apontar domínio principal para GitHub Pages (cutover realizado; preservação dos downloads ainda pendente);
 - [ ] observar erros por período de transição;
 - [ ] somente depois decidir sobre renovação da Hostinger;
 - [ ] desativar Joomla quando não houver dependência residual.
@@ -335,6 +357,56 @@ Para cada material:
 **Critério de saída:** Joomla e SGBD deixam de ser necessários para operar o site.
 
 ---
+
+## Frente transversal A — Prova de conceito Cloudflare Workers
+
+**Status: planejada.** Branch: `feat/cloudflare-workers-deployment`. Não alterar DNS, produção ou previews existentes durante o teste.
+
+- [ ] criar branch isolada e configurar Wrangler como dependência de desenvolvimento;
+- [ ] publicar somente `dist/`, mantendo Astro SSG e canonical de produção;
+- [ ] conectar repositório ao Workers Builds e validar preview de PR sem deploy em produção;
+- [ ] verificar PT/EN, trailing slash, 404 real, CSS/JS, tema, robots, sitemap, ads.txt e headers;
+- [ ] validar previews sem indexação indevida e variáveis de build públicas;
+- [ ] comparar build, desempenho e operação com GitHub Pages e Vercel;
+- [ ] avaliar redirects simples e Worker seletivo para URLs Phoca com query string, após mapear os arquivos;
+- [ ] verificar limites e custos atuais de Workers e R2, incluindo arquivos grandes;
+- [ ] documentar migração/rollback e efeitos sobre URLs dos projetos GitHub Pages;
+- [ ] decidir explicitamente se a migração será adotada; só então alterar DNS e desativar deploys redundantes.
+
+**Critério de saída:** deploy experimental funcional, evidências de comparação, plano de rollback e decisão de adoção documentada.
+
+Referência: [migração GitHub Pages → Workers](https://developers.cloudflare.com/workers/static-assets/migration-guides/github-pages-to-workers/).
+
+## Frente transversal B — Inventário acadêmico e tecnológico
+
+**Status: planejada.** Executar quando houver acesso às fontes locais; não publicar inventários privados.
+
+- [ ] inventariar backups Joomla, SQL, Phoca Download e Moodle (quando disponível);
+- [ ] inventariar repositórios GitHub, materiais locais, Drive e produção científica;
+- [ ] gerar manifesto (CSV/JSON local): instituição, disciplina, ano/semestre, título, tipo, origem, caminho, tamanho, SHA-256, duplicidade, estado, direito de publicação, classificação editorial e destino;
+- [ ] identificar arquivos ausentes, órfãos, corrompidos e duplicados por hash, sem excluir originais;
+- [ ] classificar: atual, histórico, atualizável, restrito ou candidato a descarte;
+- [ ] mapear IDs Phoca, URLs antigas e destinos R2 somente após validar correspondência;
+- [ ] separar materiais públicos de notas, dados pessoais, avaliações e conteúdos restritos;
+- [ ] preservar backups e registrar lacunas para revisão humana.
+
+**Critério de saída:** relatório reproduzível de cobertura, lacunas, volume e candidatos à migração; nenhum material publicado automaticamente.
+
+## Frente transversal C — Reconstrução de IPC/PC e laboratórios
+
+**Status: planejada.** Priorizar PC e LPC para 2027/1; depois IPC e LIPC. Confirmar ofertas, nomes oficiais, ementas, cargas horárias e linguagem antes de fechar os planos.
+
+- [ ] recuperar acervo existente e comparar com ementas e objetivos oficiais;
+- [ ] estruturar um projeto por família, nomes de trabalho `EC-PC` (PC/LPC) e `EC-IPC` (IPC/LIPC);
+- [ ] manter teoria e laboratório em áreas próprias, alinhados por tópico e semana;
+- [ ] adotar padrão editorial de EC-IA: plano, aulas Beamer, textos, notas visuais, estudos guiados, exemplos e visualizações quando úteis;
+- [ ] definir progressão de exercícios, práticas, depuração, projetos e critérios de avaliação;
+- [ ] preparar BOCA/Docker, casos de teste, execução reprodutível e feedback;
+- [ ] manter soluções, gabaritos, avaliações restritas e dados de estudantes em ambiente privado;
+- [ ] validar conteúdos, exemplos e testes antes da publicação;
+- [ ] integrar ambos os projetos ao portal via metadados e links, arquivando ofertas 2026/2 sem remover seus materiais.
+
+**Critério de saída:** planos e materiais da próxima oferta validados, laboratórios executáveis e portal apontando para os projetos corretos.
 
 ## Depois do lançamento
 
