@@ -316,9 +316,12 @@ Para cada material:
 
 - [x] criar/revisar política de privacidade base em PT/EN;
 - [ ] revisar política após ativação efetiva de analytics/publicidade;
-- [ ] revisar necessidade real de analytics;
-- [ ] se GA4 for mantido, conservar consentimento prévio;
-- [ ] considerar analytics mais simples e com menor coleta;
+- [x] cadastrar Cloudflare Web Analytics e GA4 em ambiente experimental separado;
+- [x] implementar integração por variáveis de build, desativação padrão e hostname autorizado;
+- [x] implementar consentimento básico de analytics PT/EN e atualizar política base;
+- [ ] configurar variáveis no Workers Builds, publicar e validar consentimento no navegador;
+- [ ] confirmar recebimento de dados CWA/GA4 e repetir Lighthouse com e sem consentimento;
+- [ ] avaliar métricas RUM e necessidade de manter ambos os serviços;
 - [ ] validar dependências externas;
 - [ ] minimizar fontes/scripts de terceiros;
 - [ ] monitorar links quebrados;
