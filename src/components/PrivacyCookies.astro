@@ -1,0 +1,27 @@
+---
+import { CONSENT_DAYS, CONSENT_VERSION, GA_COOKIE_DAYS } from "../lib/privacy-settings.js";
+interface Props { locale: "pt" | "en"; }
+const { locale } = Astro.props;
+const en = locale === "en";
+const days = en ? "days" : "dias";
+const rows = [
+  { key: "theme", purpose: en ? "Light/dark preference (localStorage)" : "Preferência de tema (localStorage)", duration: en ? "Until cleared or changed" : "Até limpar ou alterar", category: en ? "Functional" : "Funcional" },
+  { key: "portal-analytics-v" + CONSENT_VERSION + ":…", purpose: en ? "Versioned analytics preferences (localStorage)" : "Preferências de analytics versionadas (localStorage)", duration: CONSENT_DAYS + " " + days, category: en ? "Functional" : "Funcional" },
+  { key: "_ga, _ga_<container-id>", purpose: en ? "GA4 visitor and session identifiers" : "Identificadores de visitante e sessão do GA4", duration: GA_COOKIE_DAYS + " " + days, category: en ? "Optional analytics" : "Analítico opcional" },
+  { key: "Cloudflare Web Analytics", purpose: en ? "Page performance and visits" : "Desempenho das páginas e acessos", duration: en ? "No analytics cookies" : "Sem cookies analíticos", category: en ? "Optional measurement" : "Medição opcional" },
+];
+---
+<div class="privacy-table-wrapper">
+  <table>
+    <caption>{en ? "Storage used by the portal and optional services" : "Armazenamento utilizado pelo portal e serviços opcionais"}</caption>
+    <thead><tr><th scope="col">{en ? "Identifier" : "Identificador"}</th><th scope="col">{en ? "Purpose" : "Finalidade"}</th><th scope="col">{en ? "Duration" : "Duração"}</th><th scope="col">{en ? "Category" : "Categoria"}</th></tr></thead>
+    <tbody>{rows.map(row => <tr><th scope="row">{row.key}</th><td>{row.purpose}</td><td>{row.duration}</td><td>{row.category}</td></tr>)}</tbody>
+  </table>
+</div>
+<p>{en ? "The stated GA4 cookie duration applies to new cookies under the current settings; browser restrictions may shorten it. Older cookies may retain their original expiry until cleared. Expired consent is ignored and must be renewed; its local record may remain until replaced or cleared." : "A duração indicada dos cookies GA4 vale para novos cookies na configuração atual; o navegador pode reduzi-la. Cookies anteriores podem manter sua validade original até serem removidos. Consentimento expirado é ignorado e precisa ser renovado; o registro local pode permanecer até ser substituído ou removido."}</p>
+<style>
+  .privacy-table-wrapper { overflow-x: auto; margin-block: 1rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  caption { text-align: start; margin-bottom: .5rem; font-weight: 600; }
+  th, td { border: 1px solid currentColor; padding: .5rem; text-align: start; vertical-align: top; overflow-wrap: anywhere; }
+</style>
