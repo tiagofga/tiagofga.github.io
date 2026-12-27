@@ -330,8 +330,10 @@ Para cada material:
 - [x] avaliar carregamento postergado do GA4 (protótipo aguardando `load`: melhora laboratorial, mas latência excessiva de coleta);
 - [x] implementar agendamento independente: CWA imediato e GA4 após renderização/ociosidade, prazo de 500 ms sem depender de `load`, com cancelamento e revalidação;
 - [x] testar expiração, revogação, abas, BFCache e navegação curta no modelo unitário (20 testes);
+- [x] validar seis cenários em Chromium local com requests de analytics simulados; saída passiva antes do prazo pode perder GA4, interação antecipada inicia tag;
 - [ ] validar navegações curtas e recebimento real de eventos no navegador após deploy do novo agendamento;
-- [ ] repetir Lighthouse com o agendamento definitivo, comparar medianas e registrar impacto de coleta;
+- [x] repetir Lighthouse em laboratório com ambos autorizados (27/12/2026: 91 → 97, TBT 387 → 190,5 ms; 3 medições por versão);
+- [ ] repetir Lighthouse diretamente no Worker após deploy, inclusive sem consentimento, e verificar impacto de coleta;
 - [ ] monitorar Core Web Vitals de campo (LCP, INP, CLS), volume e viés de opt-in;
 - [ ] avaliar métricas RUM e necessidade de manter ambos os serviços;
 - [ ] validar dependências externas;

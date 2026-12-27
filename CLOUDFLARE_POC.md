@@ -157,8 +157,9 @@ não equivale ao INP de campo.
 - `node --test tests/analytics.test.js`: 20 testes aprovados (inclui execução
   de callbacks obsoletos, revogação pendente, expiração, armazenamento alterado,
   interação confiável, saída curta e BFCache simulados).
-- Build Astro completo e validação no navegador ficam pendentes até haver
-  ambiente de build/preview; o checkout local foi interrompido durante dependências.
+- Build Astro completo aprovado em 27/12/2026: `npm ci`, `npm run build`,
+  27 páginas, com analytics desabilitado e com variáveis de teste. Commitlint e
+  preview Vercel aprovados no commit de código.
 - No Worker após merge e deploy: comparar com baseline #25 no mesmo perfil de CPU,
   rede e navegador; pelo menos 3 execuções por cenário e mediana de Performance,
   TBT, LCP, CLS, bytes e início/fim das requisições. Não confundir atraso do início
@@ -173,3 +174,48 @@ não equivale ao INP de campo.
   comparar perda de eventos e acompanhar CWV (p75) em amostra suficiente.
 - Rollback: reverter apenas este commit ou desativar flags de analytics e reconstruir.
   Nenhuma mudança de DNS, domínio, main ou política de consentimento.
+
+### Resultados da implementação — 27/12/2026 BRT
+
+Smoke local em Chromium headless com build real e respostas de terceiros simuladas
+(não comprova entrega de eventos). Seis cenários aprovados:
+
+| Cenário | Requisições observadas |
+| --- | --- |
+| Recusa | Nenhuma |
+| Consentimento persistido, execução normal | CWA + GA4 |
+| Idle não executado (fallback independente) | CWA + GA4 |
+| Saída passiva antes do prazo | CWA; GA4 cancelado |
+| Interação real antecipada | CWA + GA4 |
+| Revogação de GA4 pendente | CWA; GA4 cancelado |
+
+Lighthouse 13.9.1, Chromium headless 158, mesma URL e perfil mobile simulado
+(RTT 150 ms, 1.638,4 kbit/s, CPU 4x), consentimento dos dois provedores persistido.
+Três medições válidas por versão. HTML de referência capturado do Worker e
+HTML/JS candidato do build Astro foram servidos por interceptação local no
+navegador; CSS e scripts dos provedores vieram da rede. Não é o deploy final:
+o tempo de entrega dos assets interceptados não representa o CDN.
+
+| Mediana | Referência #25 | Candidato #26 |
+| --- | ---: | ---: |
+| Performance | 91 | 97 |
+| LCP (ms) | 1.149 | 1.107 |
+| FCP (ms) | 1.149 | 1.101 |
+| TBT (ms) | 387 | 190,5 |
+| CLS | 0 | 0 |
+| Bytes transferidos | 223.586 | 225.358 |
+| Requisições | 7 | 8 |
+| Início do request GA4 (ms, captura de rede) | 135 | 131 |
+| Fim do request GA4 (ms, captura de rede) | 4.671 | 3.982 |
+
+Performance individual: referência 91/92/86; candidato 97/97/97.
+TBT individual: referência 387/330/554 ms; candidato 187/207/190,5 ms.
+As três execuções candidatas registraram HTTP 204 em GA4 collect e CWA RUM.
+Isso comprova resposta de coleta no laboratório, não a presença de cada evento
+nos relatórios. Ainda não medimos taxa de perda de page views em visitas
+curtas reais. O build candidato gera módulo JS first-party separado (~4,2 kB
+sem compressão), responsável por uma requisição adicional; medir no CDN.
+A meta de TBT mediano foi atingida no laboratório, mas não aprovada
+definitivamente: amostra pequena, browser diferente da rodada de 26/12 e
+interceptação de assets. Repetir no Worker após aprovação e publicação,
+incluindo recusa e confirmação de eventos por cenário, antes de migração DNS.
