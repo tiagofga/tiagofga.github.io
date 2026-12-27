@@ -45,6 +45,36 @@ npx wrangler deploy
 
 O Wrangler é invocado via npx nesta fase para não alterar o lockfile sem uma instalação verificável. Fixar sua versão no package.json/lockfile em uma etapa posterior, antes de uso permanente.
 
+## Analytics experimental (CWA e GA4)
+
+Os cadastros de Cloudflare Web Analytics e Google Analytics 4 foram realizados para o hostname experimental (`tiagofga-website-poc.tiagofga.workers.dev`). O GA4 utiliza uma propriedade separada da produção.
+
+Em Workers → tiagofga-website-poc → Settings → Build → Build variables and secrets, configurar **variáveis de build** (não bindings de runtime):
+
+| Variável | Valor |
+| --- | --- |
+| `PUBLIC_ANALYTICS_HOSTNAME` | `tiagofga-website-poc.tiagofga.workers.dev` |
+| `PUBLIC_ENABLE_CWA` | `true` |
+| `PUBLIC_CWA_TOKEN` | Token público do beacon fornecido pelo CWA |
+| `PUBLIC_ENABLE_GA4` | `true` |
+| `PUBLIC_GA4_MEASUREMENT_ID` | ID público G-... da propriedade Cloudflare POC |
+
+Os identificadores não são segredos de API; não usar credenciais privadas em variáveis PUBLIC. Os valores reais ficam na configuração do ambiente, não no repositório. Em Astro estático, mudanças exigem novo build/deploy. Não configurar em GitHub Pages ou Vercel nesta fase. Desativar a injeção automática do beacon, caso exista, para evitar duplicidade e respeitar o consentimento.
+
+Os dois serviços ficam desativados por padrão, são independentes e só carregam após consentimento no hostname configurado. Recusa não carrega tags; revogação desabilita GA4 e recarrega a página sem as tags. Preferência é local, por hostname e conjunto de identificadores. Os dados CWA representam apenas visitantes que aceitaram analytics; a primeira navegação pode ter métricas incompletas.
+
+### Validação de analytics
+
+- `node --test tests/analytics.test.js`: testes de configuração e consentimento sem dependências.
+- Build sem variáveis, sem tags externas; build com variáveis válidas, somente hostname autorizado.
+- Em janela privada no Workers: abrir PT e EN, confirmar que não há pedidos a `static.cloudflareinsights.com` nem `googletagmanager.com` antes da aceitação ou após recusa.
+- Aceitar, navegar entre páginas e confirmar uma instância de cada tag; conferir CWA (incluindo mudança de visibilidade da página e relatório RUM) e GA4 Realtime.
+- Revogar pelo botão no fim da página; verificar reload sem pedidos dos provedores.
+- Repetir Lighthouse antes/depois, documentando o estado de consentimento.
+- Para rollback, alterar ambas as flags para false e reconstruir.
+
+Referências: [Astro — environment variables](https://docs.astro.build/en/guides/environment-variables/), [Workers Builds — configuration](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/), [CWA — get started](https://developers.cloudflare.com/web-analytics/get-started/), [Google — basic consent mode](https://developers.google.com/tag-platform/security/guides/consent?consentmode=basic).
+
 ## Smoke tests
 
 Substituir a variável pela URL retornada pelo deploy:
