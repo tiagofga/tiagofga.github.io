@@ -326,7 +326,12 @@ Para cada material:
 - [x] configurar variáveis no Workers Builds, publicar e validar consentimento básico no navegador;
 - [x] confirmar recebimento de dados CWA no painel (26/12/2026: 2 page views na PoC);
 - [x] confirmar recebimento de eventos GA4 no Realtime (26/12/2026: 7 eventos, 1 usuário ativo em 30 min);
-- [ ] comparar Lighthouse com e sem consentimento, em condições equivalentes;
+- [x] comparar Lighthouse com e sem consentimento (26/12/2026: três medições válidas por cenário); resumo dos resultados em `CLOUDFLARE_POC.md`;
+- [x] avaliar carregamento postergado do GA4 (protótipo aguardando `load`: melhora laboratorial, mas latência excessiva de coleta);
+- [x] implementar agendamento independente: CWA imediato e GA4 após renderização/ociosidade, prazo de 500 ms sem depender de `load`, com cancelamento e revalidação;
+- [x] testar expiração, revogação, abas, BFCache e navegação curta no modelo unitário (20 testes);
+- [ ] validar navegações curtas e recebimento real de eventos no navegador após deploy do novo agendamento;
+- [ ] repetir Lighthouse com o agendamento definitivo, comparar medianas e registrar impacto de coleta;
 - [ ] monitorar Core Web Vitals de campo (LCP, INP, CLS), volume e viés de opt-in;
 - [ ] avaliar métricas RUM e necessidade de manter ambos os serviços;
 - [ ] validar dependências externas;
