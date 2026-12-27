@@ -80,12 +80,12 @@ export function initializeAnalytics(root, win = window, doc = document) {
     persistChoice("granted");
     loadTags();
     closePanel();
-    manage.focus();
+    manage.focus({ preventScroll: true });
   });
   reject.addEventListener("click", () => {
     persistChoice("denied");
     closePanel();
-    manage.focus();
+    manage.focus({ preventScroll: true });
     stopTracking();
   });
   win.addEventListener("storage", (event) => {
