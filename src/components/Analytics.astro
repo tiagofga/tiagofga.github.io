@@ -14,10 +14,6 @@ const config = analyticsConfig({
   production: import.meta.env.PROD,
 });
 const en = locale === "en";
-const providers = [
-  config?.cwa && (en ? "Cloudflare (performance)" : "Cloudflare (desempenho)"),
-  config?.ga4 && (en ? "Google Analytics (traffic and engagement)" : "Google Analytics (tráfego e engajamento)"),
-].filter(Boolean).join(en ? " and " : " e ");
 ---
 
 {config && (
@@ -29,11 +25,29 @@ const providers = [
     </div>
     <section id="analytics-consent-panel" class="analytics-panel" data-consent-panel hidden aria-labelledby="analytics-consent-title">
       <h2 id="analytics-consent-title">{en ? "Optional analytics" : "Analytics opcional"}</h2>
-      <p>{en ? "With your permission, we use " : "Com sua autorização, usamos "}{providers}{en ? " to improve this site. You can decline or change your preference at any time." : " para melhorar este site. Você pode recusar ou alterar sua preferência a qualquer momento."}</p>
+      <p>{en ? "Choose which optional measurement services you allow. You can reject both or change your preferences at any time. Browsing does not require analytics." : "Escolha quais serviços opcionais de medição você permite. Você pode recusar ambos ou modificar suas preferências a qualquer momento. A navegação não depende de analytics."}</p>
+      <fieldset class="analytics-options">
+        <legend>{en ? "Optional services" : "Serviços opcionais"}</legend>
+        {config.cwa && (
+          <label class="analytics-option">
+            <input type="checkbox" data-cwa-choice />
+            <span><strong>{en ? "Performance — Cloudflare Web Analytics" : "Desempenho — Cloudflare Web Analytics"}</strong>
+              <span>{en ? "Real page performance and visits, without analytics cookies." : "Desempenho real das páginas e acessos, sem cookies analíticos."}</span></span>
+          </label>
+        )}
+        {config.ga4 && (
+          <label class="analytics-option">
+            <input type="checkbox" data-ga4-choice />
+            <span><strong>{en ? "Audience — Google Analytics 4" : "Audiência — Google Analytics 4"}</strong>
+              <span>{en ? "Traffic, navigation and engagement; uses analytics cookies." : "Tráfego, navegação e engajamento; utiliza cookies analíticos."}</span></span>
+          </label>
+        )}
+      </fieldset>
       <a href={en ? "/en/privacy/" : "/privacidade/"}>{en ? "Privacy policy" : "Política de privacidade"}</a>
       <div class="analytics-actions">
-        <button type="button" data-accept>{en ? "Accept analytics" : "Aceitar analytics"}</button>
-        <button type="button" data-reject>{en ? "Decline" : "Recusar"}</button>
+        <button type="button" data-accept>{en ? "Accept all" : "Aceitar todos"}</button>
+        <button type="button" data-reject>{en ? "Reject all" : "Recusar todos"}</button>
+        <button type="button" data-save>{en ? "Save preferences" : "Salvar preferências"}</button>
       </div>
     </section>
   </div>
@@ -70,6 +84,11 @@ const providers = [
   .analytics-panel h2 { font-size: 1.15rem; margin: 0 0 .5rem; }
   .analytics-panel p { margin: 0 0 .5rem; font-size: .95rem; }
   .analytics-panel a { color: inherit; text-decoration: underline; }
+  .analytics-options { border: 1px solid currentColor; padding: .5rem; margin: .75rem 0; border-radius: .4rem; }
+  .analytics-options legend { padding: 0 .25rem; }
+  .analytics-option { display: flex; gap: .5rem; align-items: flex-start; margin: .5rem 0; cursor: pointer; }
+  .analytics-option input { flex: none; margin-top: .25rem; }
+  .analytics-option span span { display: block; font-size: .875rem; }
   .analytics-actions { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .75rem; }
   button {
     color: inherit;

@@ -19,78 +19,133 @@ test("configuration fails closed by default, in development and on invalid IDs",
   assert.deepEqual(analyticsConfig({ ...valid, enableCwa: "false" }), { host, cwa: "", ga4 });
 });
 
-function fixture({ hostname = host, prior = null, cwaId = cwa, gaId = ga4, blockedStorage = false } = {}) {
-  const nodes = {};
-  const scripts = [];
-  const storage = new Map();
-  const key = ["portal-analytics-v1", host, cwaId || "-", gaId || "-"].join(":");
-  if (prior) storage.set(key, prior);
-  let reloads = 0;
+import { consentKey, createConsent, parseConsent, CONSENT_DAYS, DAY_MS, GA_COOKIE_DAYS } from "../src/lib/privacy-settings.js";
+
+function fixture({ hostname = host, prior = null, cwaId = cwa, gaId = ga4, blockedStorage = false, legacy = false } = {}) {
+  const nodes = {}, scripts = [], storage = new Map(), timers = new Map();
+  let clock = 1000000000000, reloads = 0, nextTimer = 0;
+  const key = consentKey(host, cwaId, gaId);
+  if (prior) storage.set(key, typeof prior === "string" ? prior : JSON.stringify(createConsent(prior, clock)));
+  if (legacy) storage.set(["portal-analytics-v1", host, cwaId || "-", gaId || "-"].join(":"), "granted");
   const node = () => ({
-    hidden: true, events: {}, setAttribute(name, value) { this[name] = value; },
-    addEventListener(name, callback) { this.events[name] = callback; },
-    focus() {}, click() { this.events.click(); },
+    hidden: true, checked: false, events: {}, setAttribute(name, value) { this[name] = value; },
+    addEventListener(name, callback) { this.events[name] = callback; }, focus() {}, click() { this.events.click(); },
   });
-  const root = { dataset: { host, cwa: cwaId, ga4: gaId }, querySelector(selector) { return nodes[selector] ||= node(); } };
+  const root = { dataset: { host, cwa: cwaId, ga4: gaId }, querySelector(selector) {
+    if ((selector === "[data-cwa-choice]" && !cwaId) || (selector === "[data-ga4-choice]" && !gaId)) return null;
+    return nodes[selector] ||= node();
+  } };
   const win = {
-    location: { hostname, reload() { reloads++; } },
-    events: {},
+    location: { hostname, reload() { reloads++; } }, events: {},
     get localStorage() {
       if (blockedStorage) throw new Error("blocked");
-      return { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) };
+      return { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value), removeItem: key => storage.delete(key) };
     },
     addEventListener(name, callback) { this.events[name] = callback; },
+    setTimeout(callback) { const id = ++nextTimer; timers.set(id, callback); return id; },
+    clearTimeout(id) { timers.delete(id); },
   };
   const append = script => scripts.push(script);
-  const doc = { head: { append }, body: { append }, createElement: node };
-  initializeAnalytics(root, win, doc);
-  return { root, win, doc, nodes, scripts, storage, key, reloads: () => reloads };
+  const doc = { head: { append }, body: { append }, createElement: node, events: {}, visibilityState: "visible",
+    addEventListener(name, callback) { this.events[name] = callback; } };
+  initializeAnalytics(root, win, doc, () => clock);
+  return { root, win, doc, nodes, scripts, storage, key, timers, advance: ms => { clock += ms; },
+    now: () => clock, reloads: () => reloads, choice: () => parseConsent(storage.get(key), clock) };
 }
-test("no third-party tags before consent or on another hostname", () => {
-  const f = fixture();
+const srcs = f => f.scripts.map(s => s.src);
+const cwaUrl = "https://static.cloudflareinsights.com/beacon.min.js";
+const gaUrl = "https://www.googletagmanager.com/gtag/js?id=" + ga4;
+
+test("consent version, expiry, malformed and future records fail closed", () => {
+  const now = 1000000000000;
+  const valid = createConsent({ cwa: true, ga4: false }, now);
+  assert.equal(valid.expiresAt - now, CONSENT_DAYS * DAY_MS);
+  assert.deepEqual(parseConsent(JSON.stringify(valid), now + 1), valid);
+  assert.equal(parseConsent(JSON.stringify(valid), valid.expiresAt), null);
+  for (const bad of ["granted", "{", JSON.stringify({ ...valid, version: 1 }), JSON.stringify({ ...valid, cwa: "yes" }), JSON.stringify({ ...valid, savedAt: now + 1 }), JSON.stringify({ ...valid, expiresAt: now + 1 })]) assert.equal(parseConsent(bad, now), null);
+});
+
+test("no tags before consent; legacy v1 grant not inherited; wrong host", () => {
+  const f = fixture({ legacy: true });
   assert.equal(f.scripts.length, 0);
   assert.equal(f.nodes["[data-consent-panel]"].hidden, false);
-  const wrong = fixture({ hostname: "production.example.com", prior: "granted" });
+  const wrong = fixture({ hostname: "production.example.com", prior: { cwa: true, ga4: true } });
   assert.equal(wrong.scripts.length, 0);
   assert.equal(Object.keys(wrong.nodes).length, 0);
 });
-test("acceptance loads each configured tag once and disables GA advertising", () => {
+test("all four granular choices load exactly authorized providers", () => {
+  for (const cwaChoice of [false, true]) for (const gaChoice of [false, true]) {
+    const f = fixture();
+    f.nodes["[data-cwa-choice]"].checked = cwaChoice;
+    f.nodes["[data-ga4-choice]"].checked = gaChoice;
+    f.nodes["[data-save]"].click();
+    assert.deepEqual(srcs(f), [...(cwaChoice ? [cwaUrl] : []), ...(gaChoice ? [gaUrl] : [])]);
+    assert.equal(f.choice().cwa, cwaChoice);
+    assert.equal(f.choice().ga4, gaChoice);
+  }
+});
+test("accept all loads tags once, configures cookie duration and disables advertising", () => {
   const f = fixture();
   f.nodes["[data-accept]"].click();
   f.nodes["[data-accept]"].click();
   initializeAnalytics(f.root, f.win, f.doc);
-  assert.equal(f.scripts.length, 2);
-  assert.equal(f.storage.get(f.key), "granted");
-  assert.equal(f.scripts[0].src, "https://static.cloudflareinsights.com/beacon.min.js");
+  assert.deepEqual(srcs(f), [cwaUrl, gaUrl]);
   assert.deepEqual(JSON.parse(f.scripts[0]["data-cf-beacon"]), { token: cwa, spa: false });
-  assert.equal(f.scripts[1].src, "https://www.googletagmanager.com/gtag/js?id=" + ga4);
   assert.equal(f.win.dataLayer[0][2].analytics_storage, "denied");
   assert.equal(f.win.dataLayer[1][2].analytics_storage, "granted");
-  assert.equal(f.win.dataLayer[3][2].allow_google_signals, false);
-  assert.equal(f.win.dataLayer[3][2].allow_ad_personalization_signals, false);
+  const cfg = f.win.dataLayer[3][2];
+  assert.equal(cfg.allow_google_signals, false);
+  assert.equal(cfg.allow_ad_personalization_signals, false);
+  assert.equal(cfg.cookie_expires, GA_COOKIE_DAYS * 86400);
+  assert.equal(cfg.cookie_update, false);
+  assert.equal(cfg.cookie_domain, "none");
 });
-test("rejection never loads tags; acceptance after rejection works", () => {
+test("reject all persists refusal; later acceptance works without reload", () => {
   const f = fixture();
   f.nodes["[data-reject]"].click();
   assert.equal(f.scripts.length, 0);
-  assert.equal(f.storage.get(f.key), "denied");
-  assert.equal(f.reloads(), 0);
+  assert.equal(f.choice().cwa, false);
+  assert.equal(f.choice().ga4, false);
   f.nodes["[data-manage-consent]"].click();
   f.nodes["[data-accept]"].click();
   assert.equal(f.scripts.length, 2);
-  assert.equal(f.win["ga-disable-" + ga4], undefined);
+  assert.equal(f.reloads(), 0);
 });
-test("saved consent, independent providers, and withdrawal", () => {
-  const f = fixture({ prior: "granted", cwaId: "" });
-  assert.equal(f.scripts.length, 1);
-  f.nodes["[data-reject]"].click();
+test("saved granular choices restore UI; selective withdrawal reloads preserving other provider", () => {
+  const f = fixture({ prior: { cwa: true, ga4: true } });
+  assert.deepEqual(srcs(f), [cwaUrl, gaUrl]);
+  f.nodes["[data-manage-consent]"].click();
+  assert.equal(f.nodes["[data-cwa-choice]"].checked, true);
+  assert.equal(f.nodes["[data-ga4-choice]"].checked, true);
+  f.nodes["[data-ga4-choice]"].checked = false;
+  f.nodes["[data-save]"].click();
   assert.equal(f.win["ga-disable-" + ga4], true);
-  assert.equal(f.storage.get(f.key), "denied");
+  assert.equal(f.choice().ga4, false);
+  assert.equal(f.choice().cwa, true);
   assert.equal(f.reloads(), 1);
-  assert.equal(fixture({ prior: "denied" }).scripts.length, 0);
-  assert.equal(fixture({ prior: "granted", gaId: "" }).scripts.length, 1);
+  assert.deepEqual(srcs(fixture({ prior: { cwa: true, ga4: false } })), [cwaUrl]);
 });
-test("storage unavailable does not break navigation or bypass consent", () => {
+test("CWA revocation leaves GA consent; single configured provider remains independent", () => {
+  const f = fixture({ prior: { cwa: true, ga4: true } });
+  f.nodes["[data-manage-consent]"].click();
+  f.nodes["[data-cwa-choice]"].checked = false;
+  f.nodes["[data-save]"].click();
+  assert.equal(f.choice().ga4, true);
+  assert.equal(f.choice().cwa, false);
+  assert.equal(f.reloads(), 1);
+  assert.deepEqual(srcs(fixture({ prior: { cwa: true, ga4: true }, cwaId: "" })), [gaUrl]);
+  assert.deepEqual(srcs(fixture({ prior: { cwa: true, ga4: true }, gaId: "" })), [cwaUrl]);
+});
+test("expired stored consent never loads; active expiry stops tracking", () => {
+  const expired = JSON.stringify(createConsent({ cwa: true, ga4: true }, 0));
+  assert.equal(fixture({ prior: expired }).scripts.length, 0);
+  const f = fixture({ prior: { cwa: true, ga4: true } });
+  f.advance(CONSENT_DAYS * DAY_MS);
+  f.doc.events.visibilitychange();
+  assert.equal(f.reloads(), 1);
+  assert.equal(f.win["ga-disable-" + ga4], true);
+});
+test("storage unavailable does not bypass consent", () => {
   const f = fixture({ blockedStorage: true });
   assert.equal(f.scripts.length, 0);
   f.nodes["[data-accept]"].click();
@@ -98,9 +153,13 @@ test("storage unavailable does not break navigation or bypass consent", () => {
   f.nodes["[data-reject]"].click();
   assert.equal(f.reloads(), 1);
 });
-test("withdrawal in another tab reloads a tracked page", () => {
-  const f = fixture({ prior: "granted" });
-  f.storage.set(f.key, "denied");
+test("cross-tab revocation and bfcache restore enforce latest choice", () => {
+  const f = fixture({ prior: { cwa: true, ga4: true } });
+  f.storage.set(f.key, JSON.stringify(createConsent({ cwa: false, ga4: true }, f.now())));
   f.win.events.storage({ key: f.key });
   assert.equal(f.reloads(), 1);
+  const b = fixture({ prior: { cwa: true, ga4: true } });
+  b.storage.delete(b.key);
+  b.win.events.pageshow({ persisted: true });
+  assert.equal(b.reloads(), 1);
 });

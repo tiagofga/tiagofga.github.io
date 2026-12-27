@@ -315,12 +315,19 @@ Para cada material:
 ## Fase 9 — Privacidade e observabilidade
 
 - [x] criar/revisar política de privacidade base em PT/EN;
-- [ ] revisar política após ativação efetiva de analytics/publicidade;
+- [x] revisar política PT/EN, inventário de armazenamento, direitos e serviços na branch experimental;
+- [ ] validar canal de contato direto do responsável e mecanismos contratuais de tratamento internacional;
+- [ ] confirmar retenção efetiva de eventos/usuários no GA4 (meta proposta: 2 meses);
+- [x] implementar consentimento granular, versionado e com expiração de 180 dias; limitar novos cookies GA4 a 180 dias;
+- [ ] validar consentimento granular em navegador após deploy do PR dedicado;
 - [x] cadastrar Cloudflare Web Analytics e GA4 em ambiente experimental separado;
 - [x] implementar integração por variáveis de build, desativação padrão e hostname autorizado;
 - [x] implementar consentimento básico de analytics PT/EN e atualizar política base;
-- [ ] configurar variáveis no Workers Builds, publicar e validar consentimento no navegador;
-- [ ] confirmar recebimento de dados CWA/GA4 e repetir Lighthouse com e sem consentimento;
+- [x] configurar variáveis no Workers Builds, publicar e validar consentimento básico no navegador;
+- [x] confirmar recebimento de dados CWA no painel (26/12/2026: 2 page views na PoC);
+- [x] confirmar recebimento de eventos GA4 no Realtime (26/12/2026: 7 eventos, 1 usuário ativo em 30 min);
+- [ ] comparar Lighthouse com e sem consentimento, em condições equivalentes;
+- [ ] monitorar Core Web Vitals de campo (LCP, INP, CLS), volume e viés de opt-in;
 - [ ] avaliar métricas RUM e necessidade de manter ambos os serviços;
 - [ ] validar dependências externas;
 - [ ] minimizar fontes/scripts de terceiros;
