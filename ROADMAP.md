@@ -4,7 +4,107 @@ Este roadmap organiza a migração do site pessoal legado para um portal acadêm
 
 O objetivo não é restaurar o Joomla, mas **preservar seu conteúdo e sua história em uma arquitetura moderna**.
 
-## Prioridades de execução — 2026-12-26
+## Plano de execução revisado — 28/12/2026
+
+Este plano prevalece sobre as prioridades anteriores; as fases detalhadas abaixo permanecem como backlog histórico e técnico. Versões são propostas, não releases confirmadas nem prazos.
+
+| Versão | Frente | Prioridade |
+| --- | --- | --- |
+| v0.2.1 | Limpeza editorial e estabilização | P0 |
+| v0.3.0 | Cloudflare Workers em produção | P0 |
+| v0.4.0 | Identidade visual e arquitetura | P1 |
+| v0.5.0 | Ensino 2027/1 | P1 |
+| v0.6.0 | Acervo Hostinger e R2 | P1 |
+| v0.7.0 | Pesquisa e perfil acadêmico | P2 |
+| v0.8.0 | Recursos e conteúdo editorial | P2 |
+| v0.9.0 | CMS e automação | P3 |
+| v1.0.0 | Consolidação | P3 |
+
+### v0.2.1 — Limpeza editorial
+
+- [ ] Inventariar todas as seções de próximos eventos, atividades, cursos e projetos em PT/EN.
+- [ ] Remover itens futuros provisórios, datas fictícias e promessas desatualizadas; substituir por texto neutro editável, sem inventar fatos.
+- [ ] Exemplo: "Novas atividades acadêmicas serão divulgadas nesta seção."
+- [ ] Centralizar textos provisórios em arquivos de conteúdo para atualização pelo titular.
+- [ ] Arquivar ofertas 2026/2 sem excluir materiais; corrigir links EC-IA e sinalizar downloads indisponíveis.
+- [ ] Revisar linguagem genérica, promocional ou repetitiva; privilegiar voz autoral.
+- [ ] Atualizar README e documentação.
+
+### v0.3.0 — Cloudflare Workers
+
+- [x] PoC publicada; consentimento granular e otimização de analytics implementados (PRs #25 e #26).
+- [x] Lighthouse em laboratório: Performance 91 → 97, TBT 387 → 190,5 ms.
+- [x] PageSpeed Insights mobile e desktop com avaliação positiva relatada pelo titular; valores exatos não registrados.
+- [ ] Confirmar coleta CWA/GA4 pós-deploy, retenção GA4 e navegações curtas; repetir teste com ambos autorizados.
+- [ ] Documentar rollback e preservar GitHub Pages durante estabilização; manter Vercel Preview.
+- [ ] Separar configuração de produção e preview, revisar noindex, canonical, robots e sitemap.
+- [ ] Preparar PR de produção; após aprovação explícita, associar domínio principal ao Worker e redirecionar www para apex preservando caminho e query.
+- [ ] Validar DNS, DNSSEC, TLS, redirects, indexação e analytics no hostname oficial.
+- [ ] Desativar pipelines redundantes somente após estabilização.
+
+### v0.4.0 — Identidade visual acadêmica
+
+- [ ] Selecionar referências reais de sites acadêmicos e aprovar direção visual antes de implementar.
+- [ ] Adotar minimalismo acadêmico/editorial como conceito inicial: fotografia profissional, tipografia, conteúdo e hierarquia visual.
+- [ ] Reduzir aparência de site gerado por IA: excesso de cards, badges, gradientes, ícones decorativos, cantos arredondados, animações e linguagem de startup.
+- [ ] Redesenhar homepage, cabeçalho, rodapé e páginas internas; preservar Astro, PT/EN, tema claro/escuro e privacidade.
+- [ ] Centralizar dados, tokens, componentes e metadados; avaliar Content Collections e fontes locais.
+- [ ] Validar mobile, acessibilidade WCAG, desempenho e consistência visual em ambos os temas.
+
+### v0.5.0 — Ensino 2027/1
+
+- [ ] Priorizar PC/LPC em paralelo às demais frentes; um repositório por família, teoria e laboratório separados internamente.
+- [ ] Confirmar ementas e recuperar materiais; preparar planos, aulas, exemplos, exercícios e avaliações.
+- [ ] Preparar BOCA/Docker, testes e feedback; manter gabaritos e dados de alunos privados.
+- [ ] Publicar EC-PC e integrar ao portal; posteriormente reconstruir EC-IPC (IPC/LIPC).
+- [ ] Atualizar links AEDS, MLP e EC-IA; separar ofertas atuais e históricas.
+
+### v0.6.0 — Acervo Hostinger e R2
+
+- [x] Titular informa possuir ZIPs do SQL e dos arquivos da Hostinger; integridade e cobertura ainda não verificadas.
+- [ ] Inventariar backups localmente, verificar integridade, preservar originais e não executar código legado.
+- [ ] Extrair artigos, categorias, datas e metadados Joomla; mapear Phoca Download para arquivos físicos.
+- [ ] Identificar duplicados por SHA-256, arquivos ausentes, órfãos e corrompidos; gerar manifesto CSV/JSON.
+- [ ] Classificar atual, histórico, atualizável, restrito e candidato a descarte; não publicar backups, credenciais, notas ou dados pessoais.
+- [ ] Configurar R2 e domínio de arquivos; migrar piloto UEMG 2015, validar hashes e downloads antes de ampliar.
+- [ ] Recuperar acervo UNIFOR-MG, UEMG e CEFET-MG; preservar datas, fontes, licenças e URLs antigas por redirects quando possível.
+- [ ] Gerar Markdown e metadados reproduzíveis, com curadoria humana antes da publicação.
+
+### v0.7.0 — Pesquisa e perfil
+
+- [ ] Atualizar biografia PT/EN, fotografia e identificadores acadêmicos verificados (ORCID, Lattes, Scholar, GitHub).
+- [ ] Consolidar linhas de pesquisa, projetos, colaborações, publicações, DOIs, datasets, software e extensão.
+
+### v0.8.0 — Recursos editoriais
+
+- [ ] Recuperar artigos, tutoriais, dicas e minicursos do Joomla; revisar tecnicamente e preservar datas originais e de revisão.
+- [ ] Citar fontes e licenças de terceiros; avaliar AdSense e afiliados discretos em etapa separada, sem ativação automática.
+
+### v0.9.0 — CMS e automação
+
+- [ ] Avaliar Pages CMS e Decap CMS; Git como fonte de verdade.
+- [ ] Definir schemas e edição pelo navegador com preview; automatizar validação de links e sitemap; documentar fluxo editorial.
+
+### v1.0.0 — Consolidação
+
+- [ ] Auditar acessibilidade, SEO, privacidade, links, downloads e Core Web Vitals de campo.
+- [ ] Consolidar documentação, changelog, manutenção e release estável.
+
+### Sequência de PRs proposta
+
+| Branch | Entrega |
+| --- | --- |
+| `docs/roadmap-2027` | Planejamento revisado |
+| `fix/editorial-cleanup` | Limpeza editorial PT/EN |
+| `feat/cloudflare-production` | Preparação do cutover |
+| `feat/academic-design-system` | Renovação visual |
+| `refactor/content-architecture` | Conteúdo centralizado |
+| `feat/legacy-inventory` | Ferramentas de inventário local |
+| `feat/r2-archive` | Acervo público validado |
+
+Inventário e PC/LPC podem começar imediatamente em paralelo. Nenhum PR deve ser mesclado automaticamente; alterações de DNS exigem aprovação específica.
+
+## Prioridades anteriores — 2026-12-26 (registro histórico)
 
 As fases abaixo preservam o planejamento original. A execução passa a seguir frentes independentes e PRs pequenos:
 
@@ -377,7 +477,7 @@ Para cada material:
 
 ## Frente transversal A — Prova de conceito Cloudflare Workers
 
-**Status: planejada.** Branch: `feat/cloudflare-workers-deployment`. Não alterar DNS, produção ou previews existentes durante o teste.
+**Status: em validação final; PoC publicada.** Branch: `feat/cloudflare-workers-deployment`. Não alterar DNS, produção ou previews existentes durante o teste.
 
 - [ ] criar branch isolada e configurar Wrangler como dependência de desenvolvimento;
 - [ ] publicar somente `dist/`, mantendo Astro SSG e canonical de produção;
