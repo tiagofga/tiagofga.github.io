@@ -6,7 +6,6 @@ semester: 2
 status: "historical"
 legacyUrl: "https://www.tiagofga.com.br/disciplinas/uemg/2015/2%C2%BA-semestre/princ%C3%ADpios-de-desenvolvimento-de-algoritmos.html"
 legacyDownloadsUrl: "https://www.tiagofga.com.br/aulas/uemg/2015/2%C2%BA-semestre.html"
-materials: []
 ---
 
 ## Ementa original
@@ -62,6 +61,3 @@ materials: []
 - 2ª etapa - 35 pontos: 20 de prova e 15 de trabalhos.
 - 3ª etapa - 35 pontos: 25 de prova e 10 de trabalhos.
 
-## Sobre este acervo
-
-Esta página preserva a organização pública registrada para a disciplina em 2015. Os arquivos vinculados permanecem no acervo legado até a criação do armazenamento definitivo.
