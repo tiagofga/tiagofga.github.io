@@ -53,7 +53,7 @@ Separar a migração editorial da migração física. Nesta versão, recuperar p
 | Entrega | Registros identificados | PR | Estado |
 | --- | ---: | --- | --- |
 | Migração UEMG 2015 | 84 | #60 | Catálogo e sete páginas integrados; revisão das fontes e registros complementares pendente |
-| Migração CEFET-MG 2015 | 51 | A definir | Próxima |
+| Migração CEFET-MG 2015 | 51 | #62 (proposto) | Três páginas e catálogo preparados; integração condicionada à revisão e ao CI |
 | Migração UEMG 2016 | A conferir | A definir | Pendente |
 | Migração CEFET-MG 2016 | A conferir | A definir | Pendente |
 | Migração UEMG 2017 | A conferir | A definir | Pendente |
@@ -316,7 +316,8 @@ Projetos educacionais e de software continuam independentes e são integrados pe
 
 ### CEFET-MG
 
-- [ ] validar material 2015-2017 já presente no Phoca;
+- [ ] 2015 — revisar três páginas e 51 registros catalogados no PR de migração; arquivos físicos na v0.6.0;
+- [ ] validar material 2016-2017 já presente no Phoca;
 - [ ] importar material pós-2017;
 - [x] separar disciplinas atuais de acervo histórico na arquitetura de navegação;
 - [ ] excluir documentos administrativos, listas de estudantes, notas e material restrito.

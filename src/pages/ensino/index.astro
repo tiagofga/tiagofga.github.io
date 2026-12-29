@@ -20,6 +20,12 @@ const disciplinas2026 = [
   },
 ];
 
+const cefet2015 = [
+  ["Arquitetura de Computadores", "/ensino/acervo/cefet-mg/2015/arquitetura-de-computadores/"],
+  ["Linguagem de Programação II", "/ensino/acervo/cefet-mg/2015/linguagem-de-programacao-ii/"],
+  ["Fundamentos de Informática", "/ensino/acervo/cefet-mg/2015/fundamentos-de-informatica/"],
+];
+
 const legado2015 = [
   ["Estrutura de Dados II", "/ensino/acervo/uemg/2015/estrutura-de-dados-ii/"],
   ["Lógica Digital", "/ensino/acervo/uemg/2015/logica-digital/"],
@@ -94,6 +100,25 @@ const legado2015 = [
 
         <div class="archive-course-grid">
           {legado2015.map(([titulo, href]) => (
+            <a class="archive-course-link" href={href}>
+              <span>{titulo}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <div class="archive-year card">
+        <div class="archive-year-head">
+          <div>
+            <span class="tag">CEFET-MG</span>
+            <h3>2015</h3>
+          </div>
+          <span class="archive-count">3 disciplinas</span>
+        </div>
+
+        <div class="archive-course-grid">
+          {cefet2015.map(([titulo, href]) => (
             <a class="archive-course-link" href={href}>
               <span>{titulo}</span>
               <span aria-hidden="true">→</span>
