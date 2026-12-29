@@ -20,13 +20,13 @@ Riscos residuais: overrides SVGO fora dos intervalos upstream, cobertura não ex
 
 **Próxima frente:** v0.2.1 — limpeza editorial PT/EN, preservando acervo e conteúdo factual. A migração de produção para Cloudflare continua condicionada à validação e aprovação explícita.
 
-## Plano de execução revisado — 28/12/2026
+## Plano de execução revisado — 29/12/2026
 
 Este plano prevalece sobre as prioridades anteriores; as fases detalhadas abaixo permanecem como backlog histórico e técnico. Versões são propostas, não releases confirmadas nem prazos.
 
 | Versão | Frente | Prioridade |
 | --- | --- | --- |
-| v0.2.1 | Limpeza editorial e estabilização | P0 |
+| v0.2.1 | Limpeza editorial, estabilização e migração de conteúdo histórico | P0 |
 | v0.3.0 | Cloudflare Workers em produção | P0 |
 | v0.4.0 | Identidade visual e arquitetura | P1 |
 | v0.5.0 | Ensino 2027/1 | P1 |
@@ -36,7 +36,7 @@ Este plano prevalece sobre as prioridades anteriores; as fases detalhadas abaixo
 | v0.9.0 | CMS e automação | P3 |
 | v1.0.0 | Consolidação | P3 |
 
-### v0.2.1 — Limpeza editorial
+### v0.2.1 — Limpeza editorial e migração de conteúdo histórico
 
 - [ ] Inventariar todas as seções de próximos eventos, atividades, cursos e projetos em PT/EN.
 - [ ] Remover itens futuros provisórios, datas fictícias e promessas desatualizadas; substituir por texto neutro editável, sem inventar fatos.
@@ -45,6 +45,24 @@ Este plano prevalece sobre as prioridades anteriores; as fases detalhadas abaixo
 - [ ] Arquivar ofertas 2026/2 sem excluir materiais; corrigir links EC-IA e sinalizar downloads indisponíveis.
 - [ ] Revisar linguagem genérica, promocional ou repetitiva; privilegiar voz autoral.
 - [ ] Atualizar README e documentação.
+
+#### Migração cronológica do acervo Joomla
+
+Separar a migração editorial da migração física. Nesta versão, recuperar páginas, ementas, bibliografias, cronogramas e metadados públicos por instituição, ano, semestre e disciplina. Preservar IDs Phoca e caminhos originais como dados de catálogo, sem prometer disponibilidade dos arquivos. Não publicar SQL bruto, dados pessoais ou material restrito.
+
+| Entrega | Registros identificados | PR | Estado |
+| --- | ---: | --- | --- |
+| Migração UEMG 2015 | 84 | #60 | Catálogo e sete páginas integrados; revisão das fontes e registros complementares pendente |
+| Migração CEFET-MG 2015 | 51 | A definir | Próxima |
+| Migração UEMG 2016 | A conferir | A definir | Pendente |
+| Migração CEFET-MG 2016 | A conferir | A definir | Pendente |
+| Migração UEMG 2017 | A conferir | A definir | Pendente |
+| Migração do acervo 2018 | A conferir | A definir | Pendente |
+| Consolidação do catálogo histórico | A conferir | A definir | Pendente |
+
+A sequência é inicial, não exaustiva: incluir outros anos e instituições conforme as fontes. A recuperação dos artigos técnicos pode começar pelo inventário, com revisão e republicação na v0.8.0.
+
+**Critério de conclusão editorial:** páginas e metadados públicos recuperados e revisados, navegação interna funcional e indisponibilidade dos arquivos indicada claramente. Links de download legados, resolução de URLs, recuperação física e redirects de downloads ficam para v0.6.0; não bloqueiam os PRs editoriais. Não criar links de download sem destino verificado.
 
 ### v0.3.0 — Cloudflare Workers
 
@@ -79,12 +97,14 @@ Este plano prevalece sobre as prioridades anteriores; as fases detalhadas abaixo
 
 - [x] Titular informa possuir ZIPs do SQL e dos arquivos da Hostinger; integridade e cobertura ainda não verificadas.
 - [ ] Inventariar backups localmente, verificar integridade, preservar originais e não executar código legado.
-- [ ] Extrair artigos, categorias, datas e metadados Joomla; mapear Phoca Download para arquivos físicos.
+- [ ] Reutilizar os catálogos editoriais da v0.2.1 e mapear Phoca Download para arquivos físicos; completar lacunas de metadados quando necessário.
 - [ ] Identificar duplicados por SHA-256, arquivos ausentes, órfãos e corrompidos; gerar manifesto CSV/JSON.
 - [ ] Classificar atual, histórico, atualizável, restrito e candidato a descarte; não publicar backups, credenciais, notas ou dados pessoais.
 - [ ] Configurar R2 e domínio de arquivos; migrar piloto UEMG 2015, validar hashes e downloads antes de ampliar.
 - [ ] Recuperar acervo UNIFOR-MG, UEMG e CEFET-MG; preservar datas, fontes, licenças e URLs antigas por redirects quando possível.
-- [ ] Gerar Markdown e metadados reproduzíveis, com curadoria humana antes da publicação.
+- [ ] Associar destinos R2 verificados aos catálogos existentes, implementar links definitivos e redirects de downloads, testar integridade e disponibilidade.
+
+**Critério de conclusão física:** arquivos recuperados e conferidos, direitos de redistribuição verificados, downloads publicados e funcionais via R2 e redirects legados validados quando viáveis.
 
 ### v0.7.0 — Pesquisa e perfil
 
@@ -112,6 +132,7 @@ Este plano prevalece sobre as prioridades anteriores; as fases detalhadas abaixo
 | --- | --- |
 | `docs/roadmap-2027` | Planejamento revisado |
 | `fix/editorial-cleanup` | Limpeza editorial PT/EN |
+| `feat/migration-*` | Migração cronológica de páginas e catálogos históricos |
 | `feat/cloudflare-production` | Preparação do cutover |
 | `feat/academic-design-system` | Renovação visual |
 | `refactor/content-architecture` | Conteúdo centralizado |
@@ -249,7 +270,9 @@ Projetos educacionais e de software continuam independentes e são integrados pe
 - [x] migrar Princípios de Desenvolvimento de Algoritmos;
 - [x] migrar Linguagens e Programação de Compiladores;
 - [x] manter todas as disciplinas exclusivamente como acervo histórico;
-- [x] preservar metadados e links legados disponíveis;
+- [x] catalogar 84 registros do SQL principal e preservar IDs e caminhos originais (PR #60);
+- [ ] reconciliar ementas e registros complementares com as fontes;
+- [ ] tratar links e arquivos exclusivamente na v0.6.0;
 - [ ] validar todos os arquivos físicos;
 - [ ] decidir localização definitiva dos PDFs;
 - [ ] substituir endpoints Phoca por URLs permanentes;
@@ -271,7 +294,7 @@ Projetos educacionais e de software continuam independentes e são integrados pe
 - [ ] gerar Markdown inicial automaticamente;
 - [ ] manter etapa de curadoria humana antes da publicação.
 
-**Critério de saída:** uma disciplina completa pode ser migrada de forma reproduzível.
+**Critério de saída editorial:** uma disciplina pode ser catalogada de forma reproduzível, sem depender da disponibilidade dos arquivos físicos. Os itens físicos desta fase pertencem à v0.6.0.
 
 ---
 
