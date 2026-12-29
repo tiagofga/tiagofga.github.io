@@ -1,0 +1,674 @@
+[
+  {
+    "course": "EDII",
+    "legacyId": 10,
+    "title": "Aula 16/06",
+    "path": "2015/UEMG/EDII/Grafos_01.pdf",
+    "recordDate": "2015-06-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "EDII",
+    "legacyId": 11,
+    "title": "Projeto Grafos",
+    "path": "2015/UEMG/EDII/Grafo.zip",
+    "recordDate": "2015-06-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "EDII",
+    "legacyId": 12,
+    "title": "Trabalho EDII",
+    "path": "2015/UEMG/EDII/TP - Grafos.doc",
+    "recordDate": "2015-06-18",
+    "availability": "unverified"
+  },
+  {
+    "course": "EDII",
+    "legacyId": 19,
+    "title": "Trabalho EDII Rev",
+    "path": "2015/UEMG/EDII/Lista - Arvores - Rev.pdf",
+    "recordDate": "2015-06-23",
+    "availability": "unverified"
+  },
+  {
+    "course": "EDII",
+    "legacyId": 20,
+    "title": "Aula 22/06",
+    "path": "2015/UEMG/EDII/BuscaProfundidade.pdf",
+    "recordDate": "2015-06-23",
+    "availability": "unverified"
+  },
+  {
+    "course": "EDII",
+    "legacyId": 22,
+    "title": "Aula 23/06",
+    "path": "2015/UEMG/EDII/BuscaLargura.pdf",
+    "recordDate": "2015-06-25",
+    "availability": "unverified"
+  },
+  {
+    "course": "EDII",
+    "legacyId": 23,
+    "title": "Aula 29/06 - AGM",
+    "path": "2015/UEMG/EDII/rvore Geradora Mnima.pdf",
+    "recordDate": "2015-06-30",
+    "availability": "unverified"
+  },
+  {
+    "course": "EDII",
+    "legacyId": 24,
+    "title": "Aula 29/06 - Dijkstra",
+    "path": "2015/UEMG/EDII/Algoritmo Dijskra.pdf",
+    "recordDate": "2015-06-30",
+    "availability": "unverified"
+  },
+  {
+    "course": "EDII",
+    "legacyId": 25,
+    "title": "AGM - PRIM",
+    "path": "2015/UEMG/EDII/AGM_PRIM.pdf",
+    "recordDate": "2015-06-30",
+    "availability": "unverified"
+  },
+  {
+    "course": "EDII",
+    "legacyId": 26,
+    "title": "AGM - KRUSKAL",
+    "path": "2015/UEMG/EDII/Kruskal.pdf",
+    "recordDate": "2015-06-30",
+    "availability": "unverified"
+  },
+  {
+    "course": "EDII",
+    "legacyId": 27,
+    "title": "Dijkstra",
+    "path": "2015/UEMG/EDII/Dijkstra.pdf",
+    "recordDate": "2015-06-30",
+    "availability": "unverified"
+  },
+  {
+    "course": "LD",
+    "legacyId": 9,
+    "title": "Apostila LD",
+    "path": "2015/UEMG/LD/Apostila com base no livro - Sistemas Digitais.pdf",
+    "recordDate": "2015-06-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "LD",
+    "legacyId": 17,
+    "title": "Trabalho LD",
+    "path": "2015/UEMG/LD/Trabalho LD.pdf",
+    "recordDate": "2015-06-23",
+    "availability": "unverified"
+  },
+  {
+    "course": "LD",
+    "legacyId": 18,
+    "title": "Trabalho LD - Trabalho não aceito pelo André",
+    "path": "2015/UEMG/LD/Trabalho LD - Primeira Prova.pdf",
+    "recordDate": "2015-06-23",
+    "availability": "unverified"
+  },
+  {
+    "course": "IEC",
+    "legacyId": 56,
+    "title": "Aula 01",
+    "path": "2015/UEMG/IEC/Aula02.pdf",
+    "recordDate": "2015-08-13",
+    "availability": "unverified"
+  },
+  {
+    "course": "IEC",
+    "legacyId": 57,
+    "title": "Aula 02",
+    "path": "2015/UEMG/IEC/ApresentacaoSBC_PalestraUFPR_anotado.pdf",
+    "recordDate": "2015-08-13",
+    "availability": "unverified"
+  },
+  {
+    "course": "IEC",
+    "legacyId": 94,
+    "title": "Aula 03",
+    "path": "2015/UEMG/IEC/Software Livre.pdf",
+    "recordDate": "2015-09-08",
+    "availability": "unverified"
+  },
+  {
+    "course": "IEC",
+    "legacyId": 109,
+    "title": "Aula 04",
+    "path": "2015/UEMG/IEC/Segurana.pdf",
+    "recordDate": "2015-10-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "IEC",
+    "legacyId": 139,
+    "title": "Aula 05",
+    "path": "2015/UEMG/IEC/AdminDados.pdf",
+    "recordDate": "2015-11-30",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 5,
+    "title": "Livro Sistemas Digitais - Floyd",
+    "path": "2015/UEMG/SD/sistemas digitais - fundamentos e aplica - floyd thomas l_.pdf",
+    "recordDate": "2015-06-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 15,
+    "title": "Trabalho I",
+    "path": "2015/UEMG/SD/Trabalho I - Prova Anterior.docx",
+    "recordDate": "2015-06-22",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 16,
+    "title": "Trabalho II",
+    "path": "2015/UEMG/SD/Trabalho II - Memrias.docx",
+    "recordDate": "2015-06-22",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 28,
+    "title": "Aula 13/06",
+    "path": "2015/UEMG/SD/Como Construir uma ULA.pdf",
+    "recordDate": "2015-07-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 29,
+    "title": "Aula 16/06",
+    "path": "2015/UEMG/SD/Aula09_ArmazenamentoTransferencia.pdf",
+    "recordDate": "2015-07-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 30,
+    "title": "Aula 20/06",
+    "path": "2015/UEMG/SD/Aula09_MaquinasEstado_CI_Registradores.pdf",
+    "recordDate": "2015-07-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 31,
+    "title": "Aula 27/06",
+    "path": "2015/UEMG/SD/Aula10.pdf",
+    "recordDate": "2015-07-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 32,
+    "title": "Aula 27/06 - CI 2",
+    "path": "2015/UEMG/SD/Aula11_ContinuacaoFamiliasCIs.pdf",
+    "recordDate": "2015-07-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 33,
+    "title": "Aula 23/06",
+    "path": "2015/UEMG/SD/Aula09_ContComRegistDesloc.pdf",
+    "recordDate": "2015-07-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 34,
+    "title": "Material Extra",
+    "path": "2015/UEMG/SD/ApendiceB_Patterson.pdf",
+    "recordDate": "2015-07-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 35,
+    "title": "Aula 30/06",
+    "path": "2015/UEMG/SD/CaracteristicasBasicasCIDigital.pdf",
+    "recordDate": "2015-07-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 46,
+    "title": "Aula 00",
+    "path": "2015/UEMG/IA/IA_Aula_00_Apresentacao_2015.pdf",
+    "recordDate": "2015-08-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 47,
+    "title": "Aula 01",
+    "path": "2015/UEMG/IA/IA_Aula_01_Introducao_2015.pdf",
+    "recordDate": "2015-08-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 55,
+    "title": "Aula 02 - Agentes Inteligentes",
+    "path": "2015/UEMG/IA/IA_Aula_02_Agentes_2015.pdf",
+    "recordDate": "2015-08-11",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 60,
+    "title": "Aula 03",
+    "path": "2015/UEMG/IA/IA_Aula_03_Busca_2015.pdf",
+    "recordDate": "2015-08-18",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 68,
+    "title": "Aula 04",
+    "path": "2015/UEMG/IA/IA_Aula_04_Busca_Heuristica_2015.pdf",
+    "recordDate": "2015-08-25",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 86,
+    "title": "Trabalho PACMAN",
+    "path": "2015/UEMG/IA/search.zip",
+    "recordDate": "2015-09-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 87,
+    "title": "Aula 05",
+    "path": "2015/UEMG/IA/IA_Aula_05_Busca_Local_2015.pdf",
+    "recordDate": "2015-09-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 88,
+    "title": "Trabalho IA - 1ª Etapa",
+    "path": "2015/UEMG/IA/Trabalho IA.pdf",
+    "recordDate": "2015-09-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 102,
+    "title": "Aula 06",
+    "path": "2015/UEMG/IA/IA_Aula_06_Algoritmos_Geneticos_2015.pdf",
+    "recordDate": "2015-09-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 103,
+    "title": "Aula 07",
+    "path": "2015/UEMG/IA/IA_Aula_07_Agentes_Logicos_2015.pdf",
+    "recordDate": "2015-09-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 104,
+    "title": "Código Algoritmo Genético",
+    "path": "2015/UEMG/IA/CodigoAG.zip",
+    "recordDate": "2015-09-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 105,
+    "title": "Trabalho 2ª Etapa",
+    "path": "2015/UEMG/IA/Trabalho IA.pdf",
+    "recordDate": "2015-09-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 112,
+    "title": "Aula 08",
+    "path": "2015/UEMG/IA/IA_Aula_08_Logica_de_Primeira_Ordem_2015.pdf",
+    "recordDate": "2015-10-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 125,
+    "title": "Aula 09-10",
+    "path": "2015/UEMG/IA/IA_Aula_09_Prolog_2015.pdf",
+    "recordDate": "2015-11-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 135,
+    "title": "Aula 11",
+    "path": "2015/UEMG/IA/IA_Aula_11_Aprendizado_de_Maquina_2015.pdf",
+    "recordDate": "2015-11-20",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 136,
+    "title": "Aula 12",
+    "path": "2015/UEMG/IA/IA_Aula_12_Redes_Neurais_2015.pdf",
+    "recordDate": "2015-11-20",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 137,
+    "title": "Aula 13",
+    "path": "2015/UEMG/IA/IA_Aula_13_Aprendizado_Nao_Supervisionado_2015.pdf",
+    "recordDate": "2015-11-20",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 44,
+    "title": "Aula 00",
+    "path": "2015/UEMG/PDA/Princpios de Desenvolvimento de Algoritmos - Aula 00.pdf",
+    "recordDate": "2015-08-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 45,
+    "title": "Apostila de Linguagem C",
+    "path": "2015/UEMG/PDA/Apostila de Linguagem de Programacao C.pdf",
+    "recordDate": "2015-08-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 48,
+    "title": "Aula 01",
+    "path": "2015/UEMG/PDA/Aula01.pdf",
+    "recordDate": "2015-08-05",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 50,
+    "title": "Aula 02",
+    "path": "2015/UEMG/PDA/Aula02.pdf",
+    "recordDate": "2015-08-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 58,
+    "title": "Aula 03",
+    "path": "2015/UEMG/PDA/Aula PDA - Deciso.pdf",
+    "recordDate": "2015-08-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 59,
+    "title": "Lista 01",
+    "path": "2015/UEMG/PDA/ExerciciosLogica.pdf",
+    "recordDate": "2015-08-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 80,
+    "title": "Aula 05",
+    "path": "2015/UEMG/PDA/Exercicios001.pdf",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 83,
+    "title": "Aula 06",
+    "path": "2015/UEMG/PDA/Repeticao.pdf",
+    "recordDate": "2015-08-31",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 84,
+    "title": "Lista 02",
+    "path": "2015/UEMG/PDA/Lista02.pdf",
+    "recordDate": "2015-08-31",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 97,
+    "title": "Aula 07",
+    "path": "2015/UEMG/PDA/IntroducaoC.pdf",
+    "recordDate": "2015-09-15",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 99,
+    "title": "Aula 08",
+    "path": "2015/UEMG/PDA/AulaEstruturaSelecao.pdf",
+    "recordDate": "2015-09-22",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 100,
+    "title": "Lista 03",
+    "path": "2015/UEMG/PDA/Trabalho_PDA2.pdf",
+    "recordDate": "2015-09-22",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 101,
+    "title": "Aula 09",
+    "path": "2015/UEMG/PDA/RepeticaoC.pdf",
+    "recordDate": "2015-09-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 116,
+    "title": "Aula 10",
+    "path": "2015/UEMG/PDA/Vetores.pdf",
+    "recordDate": "2015-11-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 126,
+    "title": "Aula 11",
+    "path": "2015/UEMG/PDA/Strings.pdf",
+    "recordDate": "2015-11-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 127,
+    "title": "Lista Reforço",
+    "path": "2015/UEMG/PDA/Lista de exerccios de reforo.pdf",
+    "recordDate": "2015-11-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "PDA",
+    "legacyId": 129,
+    "title": "Lista 03",
+    "path": "2015/UEMG/PDA/Trabalho_PDA3.pdf",
+    "recordDate": "2015-11-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 42,
+    "title": "Aula 00",
+    "path": "2015/UEMG/LPC/Linguagens e Programao de Computadores - Aula 00.pdf",
+    "recordDate": "2015-08-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 43,
+    "title": "Aula 01",
+    "path": "2015/UEMG/LPC/Linguagens e Programao de Compiladores Aula 01.pdf",
+    "recordDate": "2015-08-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 51,
+    "title": "Aula 02 - Haskell 01",
+    "path": "2015/UEMG/LPC/haskell.pdf",
+    "recordDate": "2015-08-11",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 52,
+    "title": "Aula 02 - Haskell 02",
+    "path": "2015/UEMG/LPC/haskell2.pdf",
+    "recordDate": "2015-08-11",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 53,
+    "title": "Aula 02 - Haskell 03",
+    "path": "2015/UEMG/LPC/haskell3.pdf",
+    "recordDate": "2015-08-11",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 54,
+    "title": "Aula 02 - Haskell 04",
+    "path": "2015/UEMG/LPC/haskell4.pdf",
+    "recordDate": "2015-08-11",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 65,
+    "title": "Trabalho Haskell",
+    "path": "2015/UEMG/LPC/Trabalho de Haskell.pdf",
+    "recordDate": "2015-08-24",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 66,
+    "title": "Aula 03",
+    "path": "2015/UEMG/LPC/pratica0.docx",
+    "recordDate": "2015-08-25",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 67,
+    "title": "Aula 04",
+    "path": "2015/UEMG/LPC/Linguagem e Programao de Compiladores - Listas em Haskell.pdf",
+    "recordDate": "2015-08-25",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 98,
+    "title": "Aula 05",
+    "path": "2015/UEMG/LPC/Linguagens e Programao de Compiladores Aula 05.pdf",
+    "recordDate": "2015-09-22",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 106,
+    "title": "Aula 06",
+    "path": "2015/UEMG/LPC/Linguagens e Programao de Compiladores Aula 06.pdf",
+    "recordDate": "2015-09-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 107,
+    "title": "Aula 07",
+    "path": "2015/UEMG/LPC/Linguagens e Programao de Compiladores Aula 07.pdf",
+    "recordDate": "2015-09-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 108,
+    "title": "Trabalho 2ª Etapa",
+    "path": "2015/UEMG/LPC/Trabalho Linguagem e Programao de Compiladores.pdf",
+    "recordDate": "2015-09-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 110,
+    "title": "Aula 08",
+    "path": "2015/UEMG/LPC/Linguagens e Programao de Compiladores Aula 08.pdf",
+    "recordDate": "2015-10-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 111,
+    "title": "Aula 09",
+    "path": "2015/UEMG/LPC/Linguagens e Programao de Compiladores Aula 09.pdf",
+    "recordDate": "2015-10-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 130,
+    "title": "Aula 10",
+    "path": "2015/UEMG/LPC/Projeto de Compiladores.pdf",
+    "recordDate": "2015-11-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 131,
+    "title": "Aula 11",
+    "path": "2015/UEMG/LPC/Linguagens.pdf",
+    "recordDate": "2015-11-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 132,
+    "title": "Aula 12",
+    "path": "2015/UEMG/LPC/Expresses Regulares.pdf",
+    "recordDate": "2015-11-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 134,
+    "title": "Aula 13",
+    "path": "2015/UEMG/LPC/Gramticas.pdf",
+    "recordDate": "2015-11-20",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPC",
+    "legacyId": 138,
+    "title": "Aula 14",
+    "path": "2015/UEMG/LPC/Gramtica Derivao rvore de Deriviao e Ambiguidade em Gramticas.pdf",
+    "recordDate": "2015-11-23",
+    "availability": "unverified"
+  }
+]
