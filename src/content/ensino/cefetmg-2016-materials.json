@@ -1,0 +1,610 @@
+[
+  {
+    "course": "AW1",
+    "legacyId": 140,
+    "title": "Aula 00 ",
+    "path": "2016/CEFETMG/AW1/Aula 00 - 10022016.pdf",
+    "recordDate": "2016-02-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "AW1",
+    "legacyId": 141,
+    "title": "Aula 01",
+    "path": "2016/CEFETMG/AW1/Aula 01 - 11022016.pdf",
+    "recordDate": "2016-02-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 142,
+    "title": "Aula 00",
+    "path": "2016/CEFETMG/LP2/Aula 00 - 12022016.pdf",
+    "recordDate": "2016-02-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 143,
+    "title": "Aula 01",
+    "path": "2016/CEFETMG/LP2/Aula 01 - 12022016.pdf",
+    "recordDate": "2016-02-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 144,
+    "title": "Aula 02",
+    "path": "2016/CEFETMG/LP2/Aula 02 - 12022016.pdf",
+    "recordDate": "2016-02-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 145,
+    "title": "Aula 03",
+    "path": "2016/CEFETMG/LP2/Aula 03 - 15022016.pdf",
+    "recordDate": "2016-02-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 146,
+    "title": "Aula 04",
+    "path": "2016/CEFETMG/LP2/Aula 04 - 15022016.pdf",
+    "recordDate": "2016-02-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 147,
+    "title": "Aula 05",
+    "path": "2016/CEFETMG/LP2/Aula 05 - 15022016.pdf",
+    "recordDate": "2016-02-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "AW1",
+    "legacyId": 148,
+    "title": "Aula 02",
+    "path": "2016/CEFETMG/AW1/Aula 02 - 18022016.pdf",
+    "recordDate": "2016-02-18",
+    "availability": "unverified"
+  },
+  {
+    "course": "AW1",
+    "legacyId": 149,
+    "title": "Aula 03",
+    "path": "2016/CEFETMG/AW1/Aula 03 - 26022016 e 03032016.pdf",
+    "recordDate": "2016-02-18",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 150,
+    "title": "Plano de Curso",
+    "path": "2016/CEFETMG/PCI/Plano de curso.docx",
+    "recordDate": "2016-02-24",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 151,
+    "title": "Plano de Aula",
+    "path": "2016/CEFETMG/PCI/Plano de aula - programacao.doc",
+    "recordDate": "2016-02-24",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 152,
+    "title": "Aula 01",
+    "path": "2016/CEFETMG/PCI/Aula 01 - Introduo - 24022016.pdf",
+    "recordDate": "2016-02-24",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 153,
+    "title": "Plano de Curso",
+    "path": "2016/CEFETMG/LPCI/Plano de curso - lab.docx",
+    "recordDate": "2016-02-24",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 154,
+    "title": "Plano de Aula",
+    "path": "2016/CEFETMG/LPCI/Plano de aula - programacao - Lab.doc",
+    "recordDate": "2016-02-24",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 155,
+    "title": "Aula 06",
+    "path": "2016/CEFETMG/LP2/Aula 06 - 22022016.pdf",
+    "recordDate": "2016-03-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 156,
+    "title": "Aula 07",
+    "path": "2016/CEFETMG/LP2/Aula 07 - 22022016.pdf",
+    "recordDate": "2016-03-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 157,
+    "title": "Aula 08",
+    "path": "2016/CEFETMG/LP2/Aula 08 - 26022016.pdf",
+    "recordDate": "2016-03-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 158,
+    "title": "Aula 09",
+    "path": "2016/CEFETMG/LP2/Aula 09 - 26022016.pdf",
+    "recordDate": "2016-03-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 159,
+    "title": "Aula 10",
+    "path": "2016/CEFETMG/LP2/Aula 10 - 26022016.pdf",
+    "recordDate": "2016-03-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 160,
+    "title": "Aula 11",
+    "path": "2016/CEFETMG/LP2/Aula 11 - 26022016.pdf",
+    "recordDate": "2016-03-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 161,
+    "title": "Aula 12",
+    "path": "2016/CEFETMG/LP2/Aula 12 - 29022016.pdf",
+    "recordDate": "2016-03-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 162,
+    "title": "Exercícios de Revisão",
+    "path": "2016/CEFETMG/LP2/Reviso.docx",
+    "recordDate": "2016-03-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 163,
+    "title": "Lista de Exercícios I",
+    "path": "2016/CEFETMG/LP2/Lista de Exerccios 01 - Fundamentos - 11032016.docx",
+    "recordDate": "2016-03-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 164,
+    "title": "Plano de Curso",
+    "path": "2016/CEFETMG/LP2/PlanoCurso-LP2- CEFETMG.doc",
+    "recordDate": "2016-03-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 165,
+    "title": "Plano de Aula",
+    "path": "2016/CEFETMG/LP2/PlanoAula-LP2-CEFETMG Ano Inteiro - Copia.doc",
+    "recordDate": "2016-03-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 166,
+    "title": "Aula 03",
+    "path": "2016/CEFETMG/PCI/Aula 03 - Sistemas Numricos - 09032016.pdf",
+    "recordDate": "2016-03-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 167,
+    "title": "Aula 02",
+    "path": "2016/CEFETMG/PCI/Aula 02 - Portugol - 02032016.pdf",
+    "recordDate": "2016-03-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 168,
+    "title": "Aula 01",
+    "path": "2016/CEFETMG/LPCI/Aula 01 - Introdução - 25022016.pdf",
+    "recordDate": "2016-03-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 169,
+    "title": "Aula 01 - Portugol",
+    "path": "2016/CEFETMG/LPCI/Aula 01 - Portugol - 25022016.pdf",
+    "recordDate": "2016-03-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 170,
+    "title": "Aula 02",
+    "path": "2016/CEFETMG/LPCI/Aula 02 - Portugol - Exerccios.pdf",
+    "recordDate": "2016-03-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 171,
+    "title": "Aula 03",
+    "path": "2016/CEFETMG/LPCI/Aula 03 - Sistemas Numricos - Exerccios.pdf",
+    "recordDate": "2016-03-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "AW1",
+    "legacyId": 172,
+    "title": "Aula 04",
+    "path": "2016/CEFETMG/AW1/Aula 04 - 10032016.pdf",
+    "recordDate": "2016-03-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 173,
+    "title": "Aula 04",
+    "path": "2016/CEFETMG/PCI/Aula 04 - Raciocnio Lgico - 16032016.pdf",
+    "recordDate": "2016-03-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 174,
+    "title": "Horário Monitoria",
+    "path": "2016/CEFETMG/PCI/horrio.xlsx",
+    "recordDate": "2016-03-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "AW1",
+    "legacyId": 175,
+    "title": "Aula 05",
+    "path": "2016/CEFETMG/AW1/Aula 05 - 17032016 e 18032016.pdf",
+    "recordDate": "2016-03-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 176,
+    "title": "Aula 04",
+    "path": "2016/CEFETMG/LPCI/Aula 04 - Raciocnio Lgico - Exerccios.pdf",
+    "recordDate": "2016-03-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 177,
+    "title": "Aula 13",
+    "path": "2016/CEFETMG/LP2/Aula 13 - 07032016.pdf",
+    "recordDate": "2016-03-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 178,
+    "title": "Aula 14",
+    "path": "2016/CEFETMG/LP2/Aula 14 - 07032016.pdf",
+    "recordDate": "2016-03-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 179,
+    "title": "Lista de Exercícios II",
+    "path": "2016/CEFETMG/LP2/Lista de Exerccios 02 - Estruturas Repetio e Condio - 11032016.docx",
+    "recordDate": "2016-03-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 180,
+    "title": "Lista de Exercícios I",
+    "path": "2016/CEFETMG/PCI/Lista de Exerccios 01.pdf",
+    "recordDate": "2016-03-23",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 181,
+    "title": "Aula 05",
+    "path": "2016/CEFETMG/PCI/Aula 05 - Introduo ao C - 29032016.pdf",
+    "recordDate": "2016-03-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 182,
+    "title": "Aula 15",
+    "path": "2016/CEFETMG/LP2/Aula 15 - 21032016.pdf",
+    "recordDate": "2016-03-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 183,
+    "title": "Aula 16",
+    "path": "2016/CEFETMG/LP2/Aula 16 - 21032016.pdf",
+    "recordDate": "2016-03-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 184,
+    "title": "Aula 17",
+    "path": "2016/CEFETMG/LP2/Aula 17 - 28032016.pdf",
+    "recordDate": "2016-03-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "LP2",
+    "legacyId": 185,
+    "title": "Lista de Exercícios III",
+    "path": "2016/CEFETMG/LP2/Lista de Exerccios 03 - Vetores Matrizes e Tratamento de Exceo - 04042016.docx",
+    "recordDate": "2016-03-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "AW1",
+    "legacyId": 186,
+    "title": "Aula 06",
+    "path": "2016/CEFETMG/AW1/Aula 06 - 31032016 e 01042016.pdf",
+    "recordDate": "2016-03-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 188,
+    "title": "Aula 06",
+    "path": "2016/CEFETMG/PCI/Aula 06 -Operadores - 06042016.pdf",
+    "recordDate": "2016-04-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 189,
+    "title": "Aula 08",
+    "path": "2016/CEFETMG/PCI/Aula 08 - Selecao_C - 20042016.pdf",
+    "recordDate": "2016-04-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 190,
+    "title": "Lista de Exercícios II",
+    "path": "2016/CEFETMG/PCI/Lista de Exerccios 02.pdf",
+    "recordDate": "2016-04-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 195,
+    "title": "Aula 09",
+    "path": "2016/CEFETMG/PCI/Aula 09 - Repeticao_C - 27042016.pdf",
+    "recordDate": "2016-04-27",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 196,
+    "title": "Aula 05",
+    "path": "2016/CEFETMG/LPCI/Aula 05 - Introduo a Linguagem C - Exerccios.pdf",
+    "recordDate": "2016-04-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 197,
+    "title": "Aula 06",
+    "path": "2016/CEFETMG/LPCI/Aula 06 - Funes em C - Exerccios.pdf",
+    "recordDate": "2016-04-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 198,
+    "title": "Aula 07",
+    "path": "2016/CEFETMG/LPCI/Aula 07 - Deciso em C - Exerccios.pdf",
+    "recordDate": "2016-04-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI",
+    "legacyId": 207,
+    "title": "Trabalho 01",
+    "path": "2016/CEFETMG/TEI/Trabalho 01.pdf",
+    "recordDate": "2016-04-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI",
+    "legacyId": 208,
+    "title": "Aula 01",
+    "path": "2016/CEFETMG/TEI/Aula 01 - Introduo ao Haskell.pdf",
+    "recordDate": "2016-04-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI",
+    "legacyId": 214,
+    "title": "Aula 02",
+    "path": "2016/CEFETMG/TEI/Aula 02 - Expresses e Funes.pdf",
+    "recordDate": "2016-05-15",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI",
+    "legacyId": 215,
+    "title": "Aula 03",
+    "path": "2016/CEFETMG/TEI/Aula 03 -  Tipos de Dados.pdf",
+    "recordDate": "2016-05-15",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI",
+    "legacyId": 216,
+    "title": "Aula 04",
+    "path": "2016/CEFETMG/TEI/Aula 04 - Tuplas.pdf",
+    "recordDate": "2016-05-15",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI",
+    "legacyId": 217,
+    "title": "Trabalho 02",
+    "path": "2016/CEFETMG/TEI/Trabalho 02.pdf",
+    "recordDate": "2016-05-15",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 218,
+    "title": "Aula 10",
+    "path": "2016/CEFETMG/PCI/Aula 10 - Vetores - 11052016.pdf",
+    "recordDate": "2016-05-15",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 222,
+    "title": "Aula 11",
+    "path": "2016/CEFETMG/PCI/Aula 11 - Strings e Vetores - 18052016.pdf",
+    "recordDate": "2016-05-18",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI",
+    "legacyId": 227,
+    "title": "Aula 05",
+    "path": "2016/CEFETMG/TEI/Aula 05 - Listas.pdf",
+    "recordDate": "2016-05-20",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI",
+    "legacyId": 228,
+    "title": "Trabalho 03",
+    "path": "2016/CEFETMG/TEI/Trabalho 03.pdf",
+    "recordDate": "2016-05-20",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI",
+    "legacyId": 230,
+    "title": "Aula 06",
+    "path": "2016/CEFETMG/TEI/Aula 06 - Listas 2.pdf",
+    "recordDate": "2016-06-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI",
+    "legacyId": 231,
+    "title": "Trabalho 04",
+    "path": "2016/CEFETMG/TEI/Trabalho 04.pdf",
+    "recordDate": "2016-06-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "PCI",
+    "legacyId": 233,
+    "title": "Aula 12",
+    "path": "2016/CEFETMG/PCI/Aula 12 - Arquivos - 09062016.pdf",
+    "recordDate": "2016-06-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 234,
+    "title": "Aula 08",
+    "path": "2016/CEFETMG/LPCI/Aula 08 - Repetio em C - Exerccios.pdf",
+    "recordDate": "2016-06-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 235,
+    "title": "Aula 09",
+    "path": "2016/CEFETMG/LPCI/Aula 09 - Vetores e  Strings em C - Exerccios.pdf",
+    "recordDate": "2016-06-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 236,
+    "title": "Aula 10",
+    "path": "2016/CEFETMG/LPCI/Aula 10 - Matrizes - Exerccios.pdf",
+    "recordDate": "2016-06-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPCI",
+    "legacyId": 237,
+    "title": "Aula 11",
+    "path": "2016/CEFETMG/LPCI/Aula 11 - Arquivos- Exerccios.pdf",
+    "recordDate": "2016-06-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI",
+    "legacyId": 238,
+    "title": "Aula 07",
+    "path": "2016/CEFETMG/TEI/Aula 07 - Recursividade.pdf",
+    "recordDate": "2016-06-11",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI-MNC",
+    "legacyId": 249,
+    "title": "Aula 01",
+    "path": "2016/CEFETMG/TEI-MNC/Aula 01 - Introduo.pdf",
+    "recordDate": "2016-08-05",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI-MNC",
+    "legacyId": 265,
+    "title": "Aula 02",
+    "path": "2016/CEFETMG/TEI-MNC/Aula 02 - Processadores.pdf",
+    "recordDate": "2016-08-19",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI-MNC",
+    "legacyId": 274,
+    "title": "Aula 03",
+    "path": "2016/CEFETMG/TEI-MNC/Aula 03 - Dispositivos de leitura e gravação de dados não voláteis.pdf",
+    "recordDate": "2016-09-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "TEI-MNC",
+    "legacyId": 275,
+    "title": "Aula 04",
+    "path": "2016/CEFETMG/TEI-MNC/Aula 04 - Memria RAM.pdf",
+    "recordDate": "2016-09-09",
+    "availability": "unverified"
+  }
+]
