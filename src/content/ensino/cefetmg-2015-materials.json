@@ -1,0 +1,410 @@
+[
+  {
+    "course": "ARQ",
+    "legacyId": 1,
+    "title": "Aula 28/05",
+    "path": "2015/CEFETMG/ARQ/Arquitetura de Computadores 28052015.pdf",
+    "recordDate": "2015-06-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 2,
+    "title": "Aula 11/06",
+    "path": "2015/CEFETMG/ARQ/Arquitetura de Computadores 11062015.pdf",
+    "recordDate": "2015-06-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 3,
+    "title": "Aula 12/06",
+    "path": "2015/CEFETMG/ARQ/Arquitetura de Computadores 12062015.pdf",
+    "recordDate": "2015-06-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 4,
+    "title": "Revisão FUI",
+    "path": "2015/CEFETMG/FUI/Reviso FUI.pdf",
+    "recordDate": "2015-06-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 6,
+    "title": "Aula 27/05",
+    "path": "2015/CEFETMG/LPII/Herana 2705.pdf",
+    "recordDate": "2015-06-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 7,
+    "title": "Aula 29/05",
+    "path": "2015/CEFETMG/LPII/Herana 2905.pdf",
+    "recordDate": "2015-06-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 8,
+    "title": "Aula 12/06",
+    "path": "2015/CEFETMG/LPII/Herana 1206.pdf",
+    "recordDate": "2015-06-16",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 13,
+    "title": "Aula 19/06",
+    "path": "2015/CEFETMG/ARQ/Arquitetura de Computadores 19062015.pdf",
+    "recordDate": "2015-06-19",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 14,
+    "title": "Trabalho 2º Bimestre",
+    "path": "2015/CEFETMG/ARQ/Trabalho Arquitetura.pdf",
+    "recordDate": "2015-06-19",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 21,
+    "title": "Aula 25/06",
+    "path": "2015/CEFETMG/ARQ/Arquitetura de Computadores 25062015.pdf",
+    "recordDate": "2015-06-25",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 36,
+    "title": "Aula 25/06",
+    "path": "2015/CEFETMG/FUI/FUI.pptx",
+    "recordDate": "2015-07-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 37,
+    "title": "Aula 02/07",
+    "path": "2015/CEFETMG/FUI/Aula 0207 - Word II.pdf",
+    "recordDate": "2015-07-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 38,
+    "title": "Apostila Word",
+    "path": "2015/CEFETMG/FUI/2306_Office.pdf",
+    "recordDate": "2015-07-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 39,
+    "title": "Prova Produção de Moda",
+    "path": "2015/CEFETMG/FUI/Prova 2 Bimestre.doc",
+    "recordDate": "2015-07-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 40,
+    "title": "Imagem Produção de Moda",
+    "path": "2015/CEFETMG/FUI/producaomoda.png",
+    "recordDate": "2015-07-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 41,
+    "title": "Prova FUI",
+    "path": "2015/CEFETMG/FUI/Prova FUI.pdf",
+    "recordDate": "2015-07-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 49,
+    "title": "Aula 05/08",
+    "path": "2015/CEFETMG/LPII/Polimorfismo 0508.pdf",
+    "recordDate": "2015-08-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 61,
+    "title": "Aula 07/08",
+    "path": "2015/CEFETMG/LPII/Aula 0708 - Polimorfismo.pdf",
+    "recordDate": "2015-08-21",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 62,
+    "title": "Aula 13/08",
+    "path": "2015/CEFETMG/LPII/Interface Grafica.pdf",
+    "recordDate": "2015-08-21",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 63,
+    "title": "Aula 20/08",
+    "path": "2015/CEFETMG/LPII/Swing  Mdulo I.pdf",
+    "recordDate": "2015-08-21",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 64,
+    "title": "Aula 21/08",
+    "path": "2015/CEFETMG/LPII/Swing  Mdulo II.pdf",
+    "recordDate": "2015-08-21",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 69,
+    "title": "Aula 06/08",
+    "path": "2015/CEFETMG/ARQ/aula12.pdf",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 70,
+    "title": "Aula 07/08",
+    "path": "2015/CEFETMG/ARQ/aula13.pdf",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 71,
+    "title": "Aula 18/08",
+    "path": "2015/CEFETMG/ARQ/PPTs _ Captulo 1 Introduo.pdf",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 72,
+    "title": "Aula 18/08 - Parte 2",
+    "path": "2015/CEFETMG/ARQ/PPTs _ Captulo 2 Evoluo e desempenho do computador.pdf",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 73,
+    "title": "Aula 20/08",
+    "path": "2015/CEFETMG/ARQ/PPTs _ Captulo 3 Viso de alto nvel da funo e interconexo do computador.pdf",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 74,
+    "title": "Aula 25/08",
+    "path": "2015/CEFETMG/ARQ/Memria Principal.pdf",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 75,
+    "title": "Aula 02/07",
+    "path": "2015/CEFETMG/ARQ/Arquitetura de Computadores 0207.pdf",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 76,
+    "title": "Aula 06/08",
+    "path": "2015/CEFETMG/FUI/Fundamentos de Informtica.pdf",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 77,
+    "title": "Aula 13/08",
+    "path": "2015/CEFETMG/FUI/Aula 1308 - Microsoft Excel.pdf",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 78,
+    "title": "Apostila Excel",
+    "path": "2015/CEFETMG/FUI/APOSTILA DO MICROSOFT EXCEL2003.doc",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 79,
+    "title": "Aula 27/08",
+    "path": "2015/CEFETMG/LPII/Swing  Mdulo III.pdf",
+    "recordDate": "2015-08-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 81,
+    "title": "Modelo Artigo",
+    "path": "2015/CEFETMG/ARQ/modelosparapublicaodeartigos.rar",
+    "recordDate": "2015-08-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 82,
+    "title": "Trabalho 3º Bimestre",
+    "path": "2015/CEFETMG/ARQ/Grupos Trabalho Arquitetura de Computadores.pdf",
+    "recordDate": "2015-08-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 89,
+    "title": "Atividade Excel",
+    "path": "2015/CEFETMG/FUI/Gastos.xls",
+    "recordDate": "2015-09-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "FUI",
+    "legacyId": 90,
+    "title": "Trabalho Parte 2",
+    "path": "2015/CEFETMG/FUI/Trabalho Parte 2.pdf",
+    "recordDate": "2015-09-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 91,
+    "title": "Códigos",
+    "path": "2015/CEFETMG/LPII/codigos.zip",
+    "recordDate": "2015-09-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 92,
+    "title": "Trabalho Interface Gráfica",
+    "path": "2015/CEFETMG/LPII/Trabalho Interface Grfica.docx",
+    "recordDate": "2015-09-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 93,
+    "title": "Gerenciadores de Layout",
+    "path": "2015/CEFETMG/LPII/Aula 03092015 - Gerenciadores de Layout.pdf",
+    "recordDate": "2015-09-05",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 95,
+    "title": "Códigos Eventos",
+    "path": "2015/CEFETMG/LPII/GUI.zip",
+    "recordDate": "2015-09-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 96,
+    "title": "Aula 10/09",
+    "path": "2015/CEFETMG/LPII/Aula 10092015 - Eventos.pdf",
+    "recordDate": "2015-09-11",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 117,
+    "title": "Aula 01/09",
+    "path": "2015/CEFETMG/ARQ/Aula 0109 - Memria Cache9.pdf",
+    "recordDate": "2015-11-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 118,
+    "title": "Aula 03/09",
+    "path": "2015/CEFETMG/ARQ/CPU.pdf",
+    "recordDate": "2015-11-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 119,
+    "title": "Aula 08/09",
+    "path": "2015/CEFETMG/ARQ/Aula20080920-20Reviso.pdf",
+    "recordDate": "2015-11-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 120,
+    "title": "Aula 15/10",
+    "path": "2015/CEFETMG/ARQ/aoc_aula11.pdf",
+    "recordDate": "2015-11-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 121,
+    "title": "Aula 27/10",
+    "path": "2015/CEFETMG/ARQ/aoc_aula14.pdf",
+    "recordDate": "2015-11-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 122,
+    "title": "Aula 29/10",
+    "path": "2015/CEFETMG/ARQ/Memria Secundria.pdf",
+    "recordDate": "2015-11-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 123,
+    "title": "Aula 01/10",
+    "path": "2015/CEFETMG/ARQ/CPU-Parte2.pdf",
+    "recordDate": "2015-11-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 124,
+    "title": "Aula 09/10",
+    "path": "2015/CEFETMG/LPII/Aula09102015 - MVC-DAO-Interface.pdf",
+    "recordDate": "2015-11-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "ARQ",
+    "legacyId": 128,
+    "title": "Aula 10/11",
+    "path": "2015/CEFETMG/ARQ/PPTs _ Captulo 10 Conjuntos de instrues caractersticas e funes.ppt",
+    "recordDate": "2015-11-12",
+    "availability": "unverified"
+  },
+  {
+    "course": "LPII",
+    "legacyId": 133,
+    "title": "Aula RMI",
+    "path": "2015/CEFETMG/LPII/rmi.zip",
+    "recordDate": "2015-11-19",
+    "availability": "unverified"
+  }
+]
