@@ -1,7 +1,6 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import PageHero from "../../../components/PageHero.astro";
-import SectionHeading from "../../../components/SectionHeading.astro";
 ---
 <BaseLayout
   title="Outreach"
@@ -9,30 +8,23 @@ import SectionHeading from "../../../components/SectionHeading.astro";
 >
   <PageHero
     eyebrow="Outreach"
-    title="Academic knowledge connected with the wider community."
+    title="Outreach"
     current="Outreach"
     homeLabel="Home"
     homeHref="/en/"
-    description="Projects, short courses, workshops and other university outreach activities will be added as their records and supporting materials are validated."
+    description="Computing and technology projects, short courses and workshops for the community."
   />
 
   <section class="section">
     <div class="shell">
-      <SectionHeading
-        eyebrow="Organization"
-        title="Areas of activity"
-        description="Outreach activities are presented separately from regular courses and research projects."
-        darkEyebrow={true}
-      />
+      <h2>Areas of activity</h2>
       <div class="stage2-grid">
-        <article class="card stage2-card"><span class="stage2-symbol">PRJ</span><h3>Projects</h3><p>Institutional initiatives with defined goals, audiences, teams, time frames and outcomes.</p></article>
-        <article class="card stage2-card"><span class="stage2-symbol">CRS</span><h3>Short courses</h3><p>Training activities designed for internal and external audiences.</p></article>
-        <article class="card stage2-card"><span class="stage2-symbol">WRK</span><h3>Workshops</h3><p>Hands-on activities, demonstrations and technology training.</p></article>
+        <article class="card stage2-card"><h3>Projects</h3><p>Institutional initiatives with defined goals, audiences, teams, time frames and outcomes.</p></article>
+        <article class="card stage2-card"><h3>Short courses</h3><p>Training activities designed for internal and external audiences.</p></article>
+        <article class="card stage2-card"><h3>Workshops</h3><p>Hands-on activities, demonstrations and technology training.</p></article>
       </div>
 
-      <div class="notice stage2-notice">
-        <strong>Under curation:</strong> specific activities will be added only after titles, dates and institutional links have been verified.
-      </div>
+      <p>Individual outreach activities are not currently listed on this site.</p>
     </div>
   </section>
 </BaseLayout>
