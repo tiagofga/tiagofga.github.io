@@ -4,6 +4,22 @@ Este roadmap organiza a migração do site pessoal legado para um portal acadêm
 
 O objetivo não é restaurar o Joomla, mas **preservar seu conteúdo e sua história em uma arquitetura moderna**.
 
+## Auditoria de segurança — 29/12/2026
+
+**Status: etapa de reforço concluída; manutenção contínua.**
+
+- [x] Remediação npm e Astro 7.5.3 (PRs #28 e #39); último Security CI da main registrou zero vulnerabilidades (run 52437014179).
+- [x] Dependabot semanal (PR #29), Security CI, Dependency Review e CodeQL (PRs #40–#43).
+- [x] Build CI na branch experimental (PR #44), SHA pinning (PRs #45–#46), ajuste Commitlint (PRs #47–#48).
+- [x] Atualizações de Actions (PRs #30–#33), correção de SHA transitivo no Pages (PR #49) e sincronização Cloudflare (PR #50).
+- [x] Deployment GitHub Pages confirmado com sucesso após a correção (run 52435581047).
+- [x] SECURITY.md e documentação dos overrides temporários (PRs #51–#52).
+- [x] Rulesets, política de SHA obrigatório e revisão manual dos painéis de alertas confirmados pelo titular; contagens dos painéis não verificadas independentemente.
+
+Riscos residuais: overrides SVGO fora dos intervalos upstream, cobertura não exaustiva do CodeQL e auditoria npm dependente das informações disponíveis no momento da execução. Revisar alertas continuamente e remover overrides quando houver suporte upstream. Esta etapa não constitui certificação de segurança.
+
+**Próxima frente:** v0.2.1 — limpeza editorial PT/EN, preservando acervo e conteúdo factual. A migração de produção para Cloudflare continua condicionada à validação e aprovação explícita.
+
 ## Plano de execução revisado — 28/12/2026
 
 Este plano prevalece sobre as prioridades anteriores; as fases detalhadas abaixo permanecem como backlog histórico e técnico. Versões são propostas, não releases confirmadas nem prazos.
