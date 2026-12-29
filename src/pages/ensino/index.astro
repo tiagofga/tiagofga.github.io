@@ -51,6 +51,33 @@ const uemg2016 = [
   ]
 ];
 
+const cefet2016 = [
+  [
+    "Linguagem de Programação II",
+    "/ensino/acervo/cefet-mg/2016/linguagem-de-programacao-ii/"
+  ],
+  [
+    "Aplicações para Web I",
+    "/ensino/acervo/cefet-mg/2016/aplicacoes-para-web-i/"
+  ],
+  [
+    "Laboratório de Programação de Computadores I",
+    "/ensino/acervo/cefet-mg/2016/laboratorio-de-programacao-de-computadores-i/"
+  ],
+  [
+    "Programação de Computadores I",
+    "/ensino/acervo/cefet-mg/2016/programacao-de-computadores-i/"
+  ],
+  [
+    "Tópicos Especiais em Informática — Haskell",
+    "/ensino/acervo/cefet-mg/2016/topicos-especiais-em-informatica-haskell/"
+  ],
+  [
+    "Tópicos Especiais em Informática — Montagem e Manutenção de Computadores",
+    "/ensino/acervo/cefet-mg/2016/topicos-especiais-em-informatica-montagem-e-manutencao/"
+  ]
+];
+
 const cefet2015 = [
   ["Arquitetura de Computadores", "/ensino/acervo/cefet-mg/2015/arquitetura-de-computadores/"],
   ["Linguagem de Programação II", "/ensino/acervo/cefet-mg/2015/linguagem-de-programacao-ii/"],
@@ -131,6 +158,25 @@ const legado2015 = [
 
         <div class="archive-course-grid">
           {uemg2016.map(([titulo, href]) => (
+            <a class="archive-course-link" href={href}>
+              <span>{titulo}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <div class="archive-year card">
+        <div class="archive-year-head">
+          <div>
+            <span class="tag">CEFET-MG</span>
+            <h3>2016</h3>
+          </div>
+          <span class="archive-count">6 disciplinas</span>
+        </div>
+
+        <div class="archive-course-grid">
+          {cefet2016.map(([titulo, href]) => (
             <a class="archive-course-link" href={href}>
               <span>{titulo}</span>
               <span aria-hidden="true">→</span>
