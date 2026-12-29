@@ -1,7 +1,6 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import PageHero from "../../../components/PageHero.astro";
-import SectionHeading from "../../../components/SectionHeading.astro";
 ---
 <BaseLayout
   title="Research"
@@ -9,26 +8,21 @@ import SectionHeading from "../../../components/SectionHeading.astro";
 >
   <PageHero
     eyebrow="Research"
-    title="Applied Artificial Intelligence for scientific and computational problems."
+    title="Research"
     current="Research"
     homeLabel="Home"
     homeHref="/en/"
-    description="Research driven by computational models, data and reproducible software, with applications in drug discovery, bioinformatics and computer vision."
+    description="Machine learning, molecular representations, drug discovery, bioinformatics and computer vision."
   />
 
   <section class="section">
     <div class="shell">
-      <SectionHeading
-        eyebrow="Research areas"
-        title="Main themes"
-        description="These areas organize recurring research topics and connect projects, publications, datasets and software."
-        darkEyebrow={true}
-      />
+      <h2>Research areas</h2>
       <div class="research-grid">
-        <article class="card research-card"><span class="tag">Applied AI</span><h3>Machine Learning</h3><p>Predictive models, experimental evaluation, optimization and robustness analysis.</p></article>
-        <article class="card research-card"><span class="tag">Health</span><h3>Drug discovery</h3><p>Deep learning and molecular representations for pharmacological classification and prediction.</p></article>
-        <article class="card research-card"><span class="tag">Scientific computing</span><h3>Bioinformatics and ADMET</h3><p>Computational modelling, calibration and evaluation of properties relevant to bioactive molecules.</p></article>
-        <article class="card research-card"><span class="tag">Vision</span><h3>Computer Vision</h3><p>Visual representations, classification, explainability and image analysis.</p></article>
+        <article class="card research-card"><h3>Machine Learning</h3><p>Predictive models, experimental evaluation, optimization and robustness analysis.</p></article>
+        <article class="card research-card"><h3>Drug discovery</h3><p>Deep learning and molecular representations for pharmacological classification and prediction.</p></article>
+        <article class="card research-card"><h3>Bioinformatics and ADMET</h3><p>Computational modelling, calibration and evaluation of properties relevant to bioactive molecules.</p></article>
+        <article class="card research-card"><h3>Computer Vision</h3><p>Visual representations, classification, explainability and image analysis.</p></article>
       </div>
     </div>
   </section>
