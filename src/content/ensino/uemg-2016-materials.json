@@ -1,0 +1,746 @@
+[
+  {
+    "course": "SD",
+    "legacyId": 187,
+    "title": "Trabalho 01",
+    "path": "2016/UEMG/SD/SD- Trabalho 1.pdf",
+    "recordDate": "2016-04-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 191,
+    "title": "Aula 01",
+    "path": "2016/UEMG/SD/Aula 01 - Reviso e Introduo - 18042016.pdf",
+    "recordDate": "2016-04-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 193,
+    "title": "Aula 02",
+    "path": "2016/UEMG/SD/Aula 02 - Flip-Flops - 25042016.pdf",
+    "recordDate": "2016-04-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 194,
+    "title": "Aula 03",
+    "path": "2016/UEMG/SD/Aula 03 - Aritmtica Digital - Operaes - 25042016.pdf",
+    "recordDate": "2016-04-26",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 199,
+    "title": "Aula 01",
+    "path": "2016/UEMG/RC/Aula 01 - Introduo.pdf",
+    "recordDate": "2016-04-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 200,
+    "title": "Aula 02",
+    "path": "2016/UEMG/RC/Aula 02 - Conceitos Bsicos de Teleprocessamento e Comunicao de Dados.pdf",
+    "recordDate": "2016-04-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 201,
+    "title": "Aula 03",
+    "path": "2016/UEMG/RC/Aula 03 - ConcBasicosRedes.pdf",
+    "recordDate": "2016-04-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 202,
+    "title": "Aula 04",
+    "path": "2016/UEMG/RC/Aula 04 - Topologia e classificao.pdf",
+    "recordDate": "2016-04-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 203,
+    "title": "Aula 05",
+    "path": "2016/UEMG/RC/Aula 05 - Camadas de protocolos e seus modelos de servio.pdf",
+    "recordDate": "2016-04-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 204,
+    "title": "Aula 06",
+    "path": "2016/UEMG/RC/Aula 06 - Camada Fsica.pdf",
+    "recordDate": "2016-04-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 205,
+    "title": "Aula 07",
+    "path": "2016/UEMG/RC/Aula 07 - Equipamentos de Rede.pdf",
+    "recordDate": "2016-04-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 206,
+    "title": "Trabalho 1",
+    "path": "2016/UEMG/RC/RC- Trabalho 1.pdf",
+    "recordDate": "2016-04-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "FSI",
+    "legacyId": 209,
+    "title": "Aula 01",
+    "path": "2016/UEMG/FSI/Aula 01 - Introduo - 14042016.pdf",
+    "recordDate": "2016-05-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "FSI",
+    "legacyId": 210,
+    "title": "Aula 02",
+    "path": "2016/UEMG/FSI/Aula 02 -Fundamentos - 28042016.pdf",
+    "recordDate": "2016-05-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "FSI",
+    "legacyId": 211,
+    "title": "Trabalho 01",
+    "path": "2016/UEMG/FSI/Capitulo 1 - Laudon e Laudon.pdf",
+    "recordDate": "2016-05-02",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 212,
+    "title": "Aula 04",
+    "path": "2016/UEMG/SD/Aula 04 - Aritmtica Digital - Operaes - 02052016.pdf",
+    "recordDate": "2016-05-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 213,
+    "title": "Trabalho 02",
+    "path": "2016/UEMG/SD/SD- Trabalho 2.pdf",
+    "recordDate": "2016-05-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 219,
+    "title": "Aula 08",
+    "path": "2016/UEMG/RC/Aula 08 - Camada de Enlace de Dados.pdf",
+    "recordDate": "2016-05-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 220,
+    "title": "Aula 09",
+    "path": "2016/UEMG/RC/Aula 09 - Subcamada de Controle de Acesso de Dados.pdf",
+    "recordDate": "2016-05-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 221,
+    "title": "Aula 10",
+    "path": "2016/UEMG/RC/Aula 10 - Camada de Enlace de Dados - Apndice.pdf",
+    "recordDate": "2016-05-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 223,
+    "title": "Lista 1",
+    "path": "2016/UEMG/RC/Lista_Redes_01.pdf",
+    "recordDate": "2016-05-18",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 224,
+    "title": "Lista 2",
+    "path": "2016/UEMG/RC/Lista_Redes_02.pdf",
+    "recordDate": "2016-05-18",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 225,
+    "title": "Projeto 1",
+    "path": "2016/UEMG/RC/Redes_Projeto_I.pdf",
+    "recordDate": "2016-05-18",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 226,
+    "title": "Projeto 2",
+    "path": "2016/UEMG/RC/Redes_Projeto_II.pdf",
+    "recordDate": "2016-05-18",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 229,
+    "title": "Trabalho 04",
+    "path": "2016/UEMG/SD/SD- Trabalho 4.pdf",
+    "recordDate": "2016-05-24",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 232,
+    "title": "Aula 11",
+    "path": "2016/UEMG/RC/Aula 11 - Camada Fsica.pdf",
+    "recordDate": "2016-06-08",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 239,
+    "title": "Trabalho 05",
+    "path": "2016/UEMG/SD/Atividade ULA.pdf",
+    "recordDate": "2016-06-15",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 240,
+    "title": "Trabalho 06",
+    "path": "2016/UEMG/SD/Atividade sobre Memrias.pdf",
+    "recordDate": "2016-06-15",
+    "availability": "unverified"
+  },
+  {
+    "course": "SD",
+    "legacyId": 241,
+    "title": "Aula 05",
+    "path": "2016/UEMG/SD/Aula 05 - Etapa 3.pdf",
+    "recordDate": "2016-07-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 242,
+    "title": "Aula 12",
+    "path": "2016/UEMG/RC/Aula 12 - Camada de Transporte.pdf",
+    "recordDate": "2016-07-05",
+    "availability": "unverified"
+  },
+  {
+    "course": "FSI",
+    "legacyId": 243,
+    "title": "Aula 01 3ª Etapa",
+    "path": "2016/UEMG/FSI/FSI1.pdf",
+    "recordDate": "2016-07-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "FSI",
+    "legacyId": 244,
+    "title": "Aula 02 - 3ª Etapa ",
+    "path": "2016/UEMG/FSI/FSI2.pdf",
+    "recordDate": "2016-07-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "RC",
+    "legacyId": 245,
+    "title": "Trabalhos Redes",
+    "path": "2016/UEMG/RC/Redes.zip",
+    "recordDate": "2016-07-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 246,
+    "title": "Aula 00",
+    "path": "2016/UEMG/IA/IA_Aula_00_Apresentacao_2016.pdf",
+    "recordDate": "2016-08-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 247,
+    "title": "Aula 01",
+    "path": "2016/UEMG/IA/IA_Aula_01_Introducao_2016.pdf",
+    "recordDate": "2016-08-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 248,
+    "title": "Atividade 01",
+    "path": "2016/UEMG/IA/IA_Ex01 - Extra.pdf",
+    "recordDate": "2016-08-04",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 250,
+    "title": "Aula 00",
+    "path": "2016/UEMG/AEDII/Aula 00 - Introduo.pdf",
+    "recordDate": "2016-08-05",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 251,
+    "title": "Trabalho 01",
+    "path": "2016/UEMG/AEDII/Lista de Exerccios 00 - Reviso - 01082016.pdf",
+    "recordDate": "2016-08-05",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 252,
+    "title": "Trabalho 02",
+    "path": "2016/UEMG/AEDII/Lista de Exerccios 01 - Funes e Structs - 08082016.pdf",
+    "recordDate": "2016-08-08",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 253,
+    "title": "Aula 02",
+    "path": "2016/UEMG/IA/IA_Aula_02_Agentes_2016.pdf",
+    "recordDate": "2016-08-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 254,
+    "title": "Trabalho 01",
+    "path": "2016/UEMG/IA/IA_Ex02.pdf",
+    "recordDate": "2016-08-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 255,
+    "title": "Aula 00",
+    "path": "2016/UEMG/LFA/Aula 00 - Introduo - 05082016.pdf",
+    "recordDate": "2016-08-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 256,
+    "title": "Aula 01",
+    "path": "2016/UEMG/LFA/Aula 01 - Alfabeto - 05082016.pdf",
+    "recordDate": "2016-08-09",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 257,
+    "title": "Aula 01",
+    "path": "2016/UEMG/AEDII/Aula 01 - Funes.pdf",
+    "recordDate": "2016-08-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 258,
+    "title": "Aula 01 - Structs",
+    "path": "2016/UEMG/AEDII/Aula 01 - Structs.pdf",
+    "recordDate": "2016-08-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 259,
+    "title": "Apostila C",
+    "path": "2016/UEMG/AEDII/AposC.zip",
+    "recordDate": "2016-08-10",
+    "availability": "unverified"
+  },
+  {
+    "course": "MiniCursos",
+    "legacyId": 260,
+    "title": "Imagens",
+    "path": "2016/UEMG/MiniCursos/img.zip",
+    "recordDate": "2016-08-15",
+    "availability": "unverified"
+  },
+  {
+    "course": "MiniCursos",
+    "legacyId": 261,
+    "title": "Curso HTML5 ",
+    "path": "2016/UEMG/MiniCursos/curso html5.zip",
+    "recordDate": "2016-08-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "MiniCursos",
+    "legacyId": 262,
+    "title": "Curso LaTeX",
+    "path": "2016/UEMG/MiniCursos/curso latex.zip",
+    "recordDate": "2016-08-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "MiniCursos",
+    "legacyId": 263,
+    "title": "Imagens HTML5",
+    "path": "2016/UEMG/MiniCursos/img.zip",
+    "recordDate": "2016-08-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 264,
+    "title": "Aula 02",
+    "path": "2016/UEMG/LFA/Aula 02 - Linguagem - 12082016.pdf",
+    "recordDate": "2016-08-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 266,
+    "title": "Aula 02",
+    "path": "2016/UEMG/AEDII/Aula 02 - Tipos Abstratos de Dados - TADS - 22082016.pdf",
+    "recordDate": "2016-08-27",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 267,
+    "title": "Aula 02 - Código",
+    "path": "2016/UEMG/AEDII/Aula 02 - Cdigo PlanoCartesiano.zip",
+    "recordDate": "2016-08-27",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 268,
+    "title": "Trabalho 03",
+    "path": "2016/UEMG/AEDII/Lista de Exerccios 02 - Tipo Abstrato de Dados - 22082016.pdf",
+    "recordDate": "2016-08-27",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 269,
+    "title": "Aula 03",
+    "path": "2016/UEMG/IA/IA_Aula_03_Busca_2016.pdf",
+    "recordDate": "2016-08-27",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 270,
+    "title": "Aula 03",
+    "path": "2016/UEMG/LFA/Aula 03 - Gramtica - 26082016.pdf",
+    "recordDate": "2016-08-27",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 271,
+    "title": "Trabalho 01",
+    "path": "2016/UEMG/LFA/Trabalho 01 - Linguagens e Automatos - 26082016.pdf",
+    "recordDate": "2016-08-27",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 272,
+    "title": "Aula 03",
+    "path": "2016/UEMG/AEDII/Aula 03 - Ponteiros - 29082016.pdf",
+    "recordDate": "2016-08-29",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 273,
+    "title": "Trabalho 04",
+    "path": "2016/UEMG/AEDII/Lista de Exerccios 03 - Ponteiros - 29082016.pdf",
+    "recordDate": "2016-08-31",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 276,
+    "title": "Aula 04",
+    "path": "2016/UEMG/LFA/Aula 04 - Automato Finito Deterministico - 02092016.pdf",
+    "recordDate": "2016-09-12",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 277,
+    "title": "Trabalho Extra",
+    "path": "2016/UEMG/LFA/Trabalho Extra LFA.pdf",
+    "recordDate": "2016-09-12",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 278,
+    "title": "Aula 04",
+    "path": "2016/UEMG/AEDII/Aula 04 - Listas Estticas.pdf",
+    "recordDate": "2016-09-12",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 279,
+    "title": "Trabalho 05",
+    "path": "2016/UEMG/AEDII/Lista de Exerccios 04 - Listas Estticas - 12092016.pdf",
+    "recordDate": "2016-09-12",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 280,
+    "title": "Aula 04",
+    "path": "2016/UEMG/IA/IA_Aula_04_Busca_Heuristica_2016.pdf",
+    "recordDate": "2016-09-13",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 281,
+    "title": "Aula 05",
+    "path": "2016/UEMG/IA/IA_Aula_05_Busca_Local_2016.pdf",
+    "recordDate": "2016-09-13",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 282,
+    "title": "Aula 05",
+    "path": "2016/UEMG/AEDII/Aula 05 - Listas Dinmicas.pdf",
+    "recordDate": "2016-09-19",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 283,
+    "title": "Trabalho 06",
+    "path": "2016/UEMG/AEDII/Lista de Exerccios 05 - Listas Dinmicas- 19092016.pdf",
+    "recordDate": "2016-09-19",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 284,
+    "title": "Trabalho 07 - Extra",
+    "path": "2016/UEMG/AEDII/Lista de Exerccios 06 - Estudos para a prova.pdf",
+    "recordDate": "2016-09-19",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 285,
+    "title": "Trabalho Extra - Sem pontos",
+    "path": "2016/UEMG/LFA/Trabalho Extra - Sem pontos - LFA.pdf",
+    "recordDate": "2016-09-20",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 286,
+    "title": "Aula 06",
+    "path": "2016/UEMG/AEDII/Aula 06 - Filas.pdf",
+    "recordDate": "2016-10-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 287,
+    "title": "Trabalho 08",
+    "path": "2016/UEMG/AEDII/Lista de Exerccios 07 - Filas - 03102016.pdf",
+    "recordDate": "2016-10-03",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 288,
+    "title": "Aula 07",
+    "path": "2016/UEMG/AEDII/Aula 07 - Pilhas.pdf",
+    "recordDate": "2016-10-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 289,
+    "title": "Trabalho 08",
+    "path": "2016/UEMG/AEDII/LIsta de Exerccios 08 - Pilhas - 17102016.pdf",
+    "recordDate": "2016-10-17",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 290,
+    "title": "Trabalho 03",
+    "path": "2016/UEMG/IA/Trabalho IA.pdf",
+    "recordDate": "2016-10-24",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 291,
+    "title": "Aula 05",
+    "path": "2016/UEMG/LFA/Aula 05 - AFNe.pdf",
+    "recordDate": "2016-10-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 292,
+    "title": "Aula 06",
+    "path": "2016/UEMG/LFA/Aula 06 - Equivalencia.pdf",
+    "recordDate": "2016-10-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 293,
+    "title": "Aula 07",
+    "path": "2016/UEMG/LFA/Aula 07 - Expresses Regulares.pdf",
+    "recordDate": "2016-10-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 294,
+    "title": "Aula 06",
+    "path": "2016/UEMG/IA/IA_Aula_06_Algoritmos_Geneticos_2016.pdf",
+    "recordDate": "2016-10-31",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 295,
+    "title": "Aula 07",
+    "path": "2016/UEMG/IA/IA_Aula_07_Agentes_Logicos_2016.pdf",
+    "recordDate": "2016-10-31",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 296,
+    "title": "Aula 08",
+    "path": "2016/UEMG/IA/IA_Aula_08_Logica_de_Primeira_Ordem_2016.pdf",
+    "recordDate": "2016-10-31",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 297,
+    "title": "Aula 09",
+    "path": "2016/UEMG/IA/IA_Aula_09_Prolog_2016.pdf",
+    "recordDate": "2016-10-31",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 298,
+    "title": "Trabalho 02",
+    "path": "2016/UEMG/LFA/Trabalho 02 -  Linguagens Formais e Automatos - 31102016.pdf",
+    "recordDate": "2016-11-01",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 299,
+    "title": "Trabalho 03",
+    "path": "2016/UEMG/LFA/Trabalho 03 -  Linguagens Formais e Automatos - 25112016.pdf",
+    "recordDate": "2016-11-25",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 300,
+    "title": "Aula 08",
+    "path": "2016/UEMG/AEDII/Aula 08 - Complexidade de Algoritmos.pdf",
+    "recordDate": "2016-11-25",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 301,
+    "title": "Aula 09",
+    "path": "2016/UEMG/AEDII/Aula 09 - Mtodos de Ordenao.pdf",
+    "recordDate": "2016-11-25",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 302,
+    "title": "Aula 10",
+    "path": "2016/UEMG/IA/IA_Aula_10_Aprendizado_de_Maquina_2016.pdf",
+    "recordDate": "2016-11-28",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 303,
+    "title": "Aula 10",
+    "path": "2016/UEMG/AEDII/Aula 10 - Shell Sort.pdf",
+    "recordDate": "2016-12-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 304,
+    "title": "Aula 11",
+    "path": "2016/UEMG/AEDII/Aula 11 - Merge Sort.pdf",
+    "recordDate": "2016-12-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 305,
+    "title": "Aula 12",
+    "path": "2016/UEMG/AEDII/Aula 12 - Quick Sort.pdf",
+    "recordDate": "2016-12-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "LFA",
+    "legacyId": 306,
+    "title": "Aula 08",
+    "path": "2016/UEMG/LFA/Aula 08 - Linguagens Livres de Contexto e Automtos de Pilha.pdf",
+    "recordDate": "2016-12-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 307,
+    "title": "Trabalho 09",
+    "path": "2016/UEMG/AEDII/Lista de Exerccios 09 - Estudos para a prova.pdf",
+    "recordDate": "2016-12-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "AEDII",
+    "legacyId": 308,
+    "title": "Trabalho 10",
+    "path": "2016/UEMG/AEDII/Lista de Exerccios 10 - Complexidade de Algoritmos e Mtodos de Ordenao.pdf",
+    "recordDate": "2016-12-06",
+    "availability": "unverified"
+  },
+  {
+    "course": "IA",
+    "legacyId": 309,
+    "title": "Trabalho 4",
+    "path": "2016/UEMG/IA/Trabalhos IA.zip",
+    "recordDate": "2016-12-08",
+    "availability": "unverified"
+  }
+]
