@@ -1,12 +1,12 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 
-const atuais = [
+const disciplinas2026 = [
   {
     sigla: "IA",
     titulo: "Inteligência Artificial",
     periodo: "2026/2",
-    descricao: "Conteúdo atual da disciplina, materiais de apoio, atividades e recursos complementares.",
+    descricao: "Materiais de apoio, atividades e recursos complementares.",
     href: "https://tiagofga.github.io/EC-IA/",
     cta: "Abrir disciplina ↗",
   },
@@ -14,7 +14,7 @@ const atuais = [
     sigla: "LIPC",
     titulo: "Laboratório de Introdução à Programação de Computadores",
     periodo: "2026/2",
-    descricao: "Conteúdo atual da disciplina, práticas de laboratório, listas e materiais de programação.",
+    descricao: "Práticas de laboratório, listas e materiais de programação.",
     href: null,
     cta: null,
   },
@@ -32,53 +32,41 @@ const legado2015 = [
 ---
 <BaseLayout
   title="Ensino"
-  description="Disciplinas atuais, recursos de ensino e acervo histórico da trajetória docente."
+  description="Disciplinas disciplinas2026, recursos de ensino e acervo histórico da trajetória docente."
 >
   <section class="teaching-hero">
-    <div class="shell teaching-hero-grid">
+    <div class="shell">
       <div>
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/">Início</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">Ensino</span>
         </nav>
-        <p class="eyebrow">Ensino</p>
-        <h1>Disciplinas atuais e acervo histórico em um único espaço.</h1>
-        <p class="lead-dark">
-          O conteúdo em andamento aparece primeiro. Materiais de períodos anteriores permanecem organizados separadamente como acervo histórico.
-        </p>
+        <h1>Ensino</h1>
+        <p class="lead-dark">Disciplinas e materiais didáticos em Computação.</p>
       </div>
-      <aside class="teaching-summary card">
-        <span class="tag">Semestre atual</span>
-        <strong>2026/2</strong>
-        <p>2 disciplinas em andamento</p>
-      </aside>
     </div>
   </section>
 
   <section class="section">
     <div class="shell">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow eyebrow-dark">Em andamento</p>
-          <h2>Disciplinas atuais</h2>
-        </div>
-        <p>Área principal para estudantes: acesso rápido aos materiais e recursos usados no semestre corrente.</p>
-      </div>
+      <h2>Disciplinas atuais</h2>
+      <p>As disciplinas do próximo período letivo serão divulgadas nesta seção.</p>
+    </div>
+  </section>
 
+  <section class="section" style="padding-top: 0">
+    <div class="shell">
+      <h2>CEFET-MG · 2026/2</h2>
       <div class="current-courses">
-        {atuais.map((disciplina) => (
+        {disciplinas2026.map((disciplina) => (
           <article class="card current-course">
-            <div class="course-topline">
-              <span class="course-code">{disciplina.sigla}</span>
-              <span class="tag">{disciplina.periodo}</span>
-            </div>
             <h3>{disciplina.titulo}</h3>
             <p>{disciplina.descricao}</p>
             {disciplina.href ? (
               <a class="button light" href={disciplina.href}>{disciplina.cta}</a>
             ) : (
-              <span class="course-status">Página atual a integrar ao portal</span>
+              <span class="course-status">Materiais indisponíveis neste site</span>
             )}
           </article>
         ))}
@@ -90,12 +78,9 @@ const legado2015 = [
     <div class="shell">
       <div class="section-heading">
         <div>
-          <p class="eyebrow eyebrow-dark">Trajetória docente</p>
           <h2>Acervo histórico</h2>
         </div>
-        <p>
-          Disciplinas de períodos anteriores são preservadas para consulta, sempre identificadas como conteúdo histórico e separadas das turmas atuais.
-        </p>
+        <p>Materiais organizados por instituição e ano.</p>
       </div>
 
       <div class="archive-year card">
@@ -117,10 +102,6 @@ const legado2015 = [
         </div>
       </div>
 
-      <div class="archive-note">
-        <strong>Organização proposta:</strong>
-        anos e instituições anteriores entram aqui progressivamente. O acervo não compete visualmente com as disciplinas correntes.
-      </div>
     </div>
   </section>
 </BaseLayout>
