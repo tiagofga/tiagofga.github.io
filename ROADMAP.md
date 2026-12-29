@@ -53,8 +53,8 @@ Separar a migração editorial da migração física. Nesta versão, recuperar p
 | Entrega | Registros identificados | PR | Estado |
 | --- | ---: | --- | --- |
 | Migração UEMG 2015 | 84 | #60 | Catálogo e sete páginas integrados; revisão das fontes e registros complementares pendente |
-| Migração CEFET-MG 2015 | 51 | #62 (proposto) | Três páginas e catálogo preparados; integração condicionada à revisão e ao CI |
-| Migração UEMG 2016 | A conferir | A definir | Pendente |
+| Migração CEFET-MG 2015 | 51 | #62 | Integrado |
+| Migração UEMG 2016 | 93 | #63 (proposto) | Seis disciplinas e minicursos preparados; integração condicionada à revisão e ao CI |
 | Migração CEFET-MG 2016 | A conferir | A definir | Pendente |
 | Migração UEMG 2017 | A conferir | A definir | Pendente |
 | Migração do acervo 2018 | A conferir | A definir | Pendente |
