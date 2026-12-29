@@ -1,13 +1,12 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
-import SectionHeading from "../../../components/SectionHeading.astro";
 
-const currentCourses = [
+const pastCourses = [
   {
     code: "AI",
     title: "Artificial Intelligence",
     term: "2026/2",
-    description: "Current course materials, activities and supplementary resources.",
+    description: "Course materials, activities and supplementary resources.",
     href: "https://tiagofga.github.io/EC-IA/",
     action: "Open course ↗",
   },
@@ -15,7 +14,7 @@ const currentCourses = [
     code: "LIPC",
     title: "Introduction to Computer Programming Laboratory",
     term: "2026/2",
-    description: "Laboratory exercises, programming lists and materials for the current semester.",
+    description: "Laboratory exercises and programming materials.",
     href: null,
     action: null,
   },
@@ -26,54 +25,48 @@ const currentCourses = [
   description="Current courses, educational resources and the historical teaching archive."
 >
   <section class="teaching-hero">
-    <div class="shell teaching-hero-grid">
+    <div class="shell">
       <div>
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/en/">Home</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">Teaching</span>
         </nav>
-        <p class="eyebrow">Teaching</p>
-        <h1>Current courses and the historical teaching archive in one place.</h1>
-        <p class="lead-dark">Current teaching appears first. Materials from previous years remain clearly separated as historical content.</p>
+        <h1>Teaching</h1>
+        <p class="lead-dark">Courses and educational materials in Computing.</p>
       </div>
-      <aside class="teaching-summary card">
-        <span class="tag">Current term</span>
-        <strong>2026/2</strong>
-        <p>2 courses in progress</p>
-      </aside>
     </div>
   </section>
 
   <section class="section">
     <div class="shell">
-      <SectionHeading
-        eyebrow="In progress"
-        title="Current courses"
-        description="Quick access to the materials and resources used during the current semester."
-        darkEyebrow={true}
-      />
+      <h2>Current courses</h2>
+      <p>Courses for the next academic term will be listed here.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0">
+    <div class="shell">
+      <h2>CEFET-MG · 2026/2</h2>
 
       <div class="current-courses">
-        {currentCourses.map((course) => (
+        {pastCourses.map((course) => (
           <article class="card current-course">
-            <div class="course-topline">
-              <span class="course-code">{course.code}</span>
-              <span class="tag">{course.term}</span>
-            </div>
             <h3>{course.title}</h3>
             <p>{course.description}</p>
             {course.href ? (
               <a class="button light" href={course.href}>{course.action}</a>
             ) : (
-              <span class="course-status">Portal integration in progress</span>
+              <span class="course-status">Materials unavailable on this site</span>
             )}
           </article>
         ))}
       </div>
 
-      <div class="notice stage2-notice">
-        <strong>Historical archive:</strong> legacy course pages remain available in Portuguese while the archive is reviewed. <a class="card-link" href="/ensino/#acervo">Open Portuguese archive →</a>
+      <div id="acervo">
+        <h2>Historical archive</h2>
+        <p>Course materials from UEMG (2015), available in Portuguese.</p>
+        <a class="card-link" href="/ensino/#acervo">Browse the archive →</a>
       </div>
     </div>
   </section>
