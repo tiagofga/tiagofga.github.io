@@ -1,0 +1,36 @@
+---
+import BaseLayout from "../../../../../layouts/BaseLayout.astro";
+import Content, { frontmatter } from "../../../../../content/ensino/cefetmg-2015-fundamentos-de-informatica.md";
+import catalog from "../../../../../content/ensino/cefetmg-2015-materials.json";
+
+const { title, institution, year } = frontmatter;
+const materials = catalog.filter(item => item.course === "FUI");
+---
+<BaseLayout title={`${title} — ${institution} ${year}`} description={`Acervo histórico da disciplina de ${title}, ${institution}, ${year}.`}>
+  <section class="archive-hero">
+    <div class="shell">
+      <div class="breadcrumb"><a href="/">Início</a> / <a href="/ensino/#acervo">Ensino</a> / CEFET-MG / 2015</div>
+      <h1>{title}</h1>
+      <p>{institution} · {year}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="shell">
+      <article class="card content-panel">
+        <Content />
+        <h2>Materiais catalogados ({materials.length})</h2>
+        <p>Registro histórico dos materiais da disciplina. Os arquivos não estão disponíveis para download neste site.</p>
+        <div class="material-list">
+          {materials.map(item => (
+            <div class="material">
+              <div>
+                <strong>{item.title}</strong>
+                <small>{item.recordDate.split("-").reverse().join("/")} · {item.path.split("/").pop()}</small>
+              </div>
+            </div>
+          ))}
+        </div>
+      </article>
+    </div>
+  </section>
+</BaseLayout>
