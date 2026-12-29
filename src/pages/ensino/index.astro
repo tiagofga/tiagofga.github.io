@@ -20,6 +20,37 @@ const disciplinas2026 = [
   },
 ];
 
+const uemg2016 = [
+  [
+    "Sistemas Digitais",
+    "/ensino/acervo/uemg/2016/sistemas-digitais/"
+  ],
+  [
+    "Redes de Computadores",
+    "/ensino/acervo/uemg/2016/redes-de-computadores/"
+  ],
+  [
+    "Fundamentos de Sistemas de Informação",
+    "/ensino/acervo/uemg/2016/fundamentos-de-sistemas-de-informacao/"
+  ],
+  [
+    "Inteligência Artificial",
+    "/ensino/acervo/uemg/2016/inteligencia-artificial/"
+  ],
+  [
+    "Algoritmos e Estrutura de Dados II",
+    "/ensino/acervo/uemg/2016/algoritmos-e-estrutura-de-dados-ii/"
+  ],
+  [
+    "Linguagens Formais e Autômatos",
+    "/ensino/acervo/uemg/2016/linguagens-formais-e-automatos/"
+  ],
+  [
+    "Minicursos",
+    "/ensino/acervo/uemg/2016/minicursos/"
+  ]
+];
+
 const cefet2015 = [
   ["Arquitetura de Computadores", "/ensino/acervo/cefet-mg/2015/arquitetura-de-computadores/"],
   ["Linguagem de Programação II", "/ensino/acervo/cefet-mg/2015/linguagem-de-programacao-ii/"],
@@ -87,6 +118,25 @@ const legado2015 = [
           <h2>Acervo histórico</h2>
         </div>
         <p>Materiais organizados por instituição e ano.</p>
+      </div>
+
+      <div class="archive-year card">
+        <div class="archive-year-head">
+          <div>
+            <span class="tag">UEMG</span>
+            <h3>2016</h3>
+          </div>
+          <span class="archive-count">6 disciplinas e minicursos</span>
+        </div>
+
+        <div class="archive-course-grid">
+          {uemg2016.map(([titulo, href]) => (
+            <a class="archive-course-link" href={href}>
+              <span>{titulo}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          ))}
+        </div>
       </div>
 
       <div class="archive-year card">
