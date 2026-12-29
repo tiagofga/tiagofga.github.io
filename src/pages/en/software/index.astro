@@ -3,10 +3,10 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import PageHero from "../../../components/PageHero.astro";
 
 const projects = [
-  ["EC-IA","Teaching + Software","Open educational resource for the Artificial Intelligence course.","https://tiagofga.github.io/EC-IA/"],
-  ["Algorithms in C","Teaching + Software","Implementations, tests, exercises and documentation for data structures and algorithms.","https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C"],
-  ["Modular MLP","Research + Software","Modular multilayer perceptron implementation in modern C++.","https://tiagofga.github.io/mlp/"],
-  ["Drug-CNN","Research + Software","Deep learning applied to pharmacological class prediction and drug discovery.","https://github.com/tiagofga/drug-cnn"],
+  ["EC-IA","Teaching","Open educational resource for the Artificial Intelligence course.","https://tiagofga.github.io/EC-IA/"],
+  ["Algorithms in C","Teaching","Implementations, tests, exercises and documentation for data structures and algorithms.","https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C"],
+  ["Modular MLP","Research","Modular multilayer perceptron implementation in modern C++.","https://tiagofga.github.io/mlp/"],
+  ["Drug-CNN","Research","Deep learning applied to pharmacological class prediction and drug discovery.","https://github.com/tiagofga/drug-cnn"],
 ];
 ---
 <BaseLayout
@@ -15,11 +15,11 @@ const projects = [
 >
   <PageHero
     eyebrow="Software"
-    title="Open projects for research, teaching and experimentation."
+    title="Software"
     current="Software"
     homeLabel="Home"
     homeHref="/en/"
-    description="This area highlights selected projects. Detailed technical documentation remains in each repository or project website, while this portal provides context and discovery."
+    description="Open-source projects developed for teaching and research."
   />
 
   <section class="section">
@@ -38,9 +38,6 @@ const projects = [
         ))}
       </div>
 
-      <div class="notice stage2-notice">
-        <strong>Curated selection:</strong> this page is not an automatic mirror of GitHub. Only representative research, teaching and technical projects are included.
-      </div>
     </div>
   </section>
 </BaseLayout>
